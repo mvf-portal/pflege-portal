@@ -1,11 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- erzeugt von hub-scripts/studienseiten.py -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://pflege.m-vf.de/</loc><lastmod>2026-11-28</lastmod></url>
-<url><loc>https://pflege.m-vf.de/studie/</loc><lastmod>2026-11-28</lastmod></url>
+<url><loc>https://pflege.m-vf.de/</loc><lastmod>2026-11-29</lastmod></url>
+<url><loc>https://pflege.m-vf.de/studie/</loc><lastmod>2026-11-29</lastmod></url>
 <url><loc>https://pflege.m-vf.de/neue-studien.html</loc></url>
 <url><loc>https://pflege.m-vf.de/newsletter.html</loc></url>
 <url><loc>https://pflege.m-vf.de/themen-quellen.html</loc></url>
+<url><loc>https://pflege.m-vf.de/studie/43104788/</loc><lastmod>2026-11-29</lastmod></url>
+<url><loc>https://pflege.m-vf.de/studie/43104304/</loc><lastmod>2026-11-29</lastmod></url>
+<url><loc>https://pflege.m-vf.de/studie/43104281/</loc><lastmod>2026-11-29</lastmod></url>
+<url><loc>https://pflege.m-vf.de/studie/43100740/</loc><lastmod>2026-11-29</lastmod></url>
+<url><loc>https://pflege.m-vf.de/studie/43098608/</loc><lastmod>2026-11-29</lastmod></url>
+<url><loc>https://pflege.m-vf.de/studie/43095502/</loc><lastmod>2026-11-29</lastmod></url>
 <url><loc>https://pflege.m-vf.de/studie/43101694/</loc><lastmod>2026-11-28</lastmod></url>
 <url><loc>https://pflege.m-vf.de/studie/43101076/</loc><lastmod>2026-11-28</lastmod></url>
 <url><loc>https://pflege.m-vf.de/studie/43100892/</loc><lastmod>2026-11-28</lastmod></url>
