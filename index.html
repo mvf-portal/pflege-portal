@@ -2453,62 +2453,17 @@ const DB = [
 
 // Momentaufnahme neuester Studien (PubMed, nach Datum sortiert) — deutsche Zusammenfassungen
 // === STUDIES-BLOCK-START (taeglich 06:00 Uhr von GitHub Actions ersetzt) ===
-const SNAP_DATE = "4. Dez. 2026, 05:01 Uhr";
+const SNAP_DATE = "5. Dez. 2026, 05:00 Uhr";
 const SNAP_STATUS = "neu";
 const STUDIES = [
   {
-    journal:"Scand J Caring Sci", year:"2026", pmid:"43115034",
-    author:"Christiansen M et al.", pubdate:"Dez. 2026",
-    added:"01.12.2026",
-    title:"Fundamentals of Care im Pflegecurriculum: wie Lehrende es verstehen",
-    sum:"Explorative qualitative Analyse von Notizen aus 37 Lehrenden-Workshops an einer schwedischen Pflegefachausbildung zur frühen Integrationsphase des Fundamentals-of-Care-Rahmens ins Curriculum.",
-    result:"Vier Kategorien identifiziert: (1) FoC-Implementierung, (2) Konzeptklänung, (3) Lehren und Lernen, (4) Literatur und theoretische Positionierung. Lehrende sahen FoC-Rahmen als potenziell klärend für Pflegewissen, unterstützend für gemeinsame Fachsprache und strukturgebend für Curriculum-Kohärenz. Implementierung warf aber Fragen auf zu Rationale, Facultyabstimmung, theoretischer Positionierung und Kontinuität zwischen Hochschule und klinischem Lernen. Frühe Integration erfordert mehr als Curriculum-Planung, profitiert von Lehrenden-Workshops zur gemeinsamen Verständigungs- und Alignmententwicklung.",
-    transfer:"Schweden, vergleichbares europäisches Pflegeausbildungssystem; FoC-Implementierung auch deutsches Anliegen"
-  },
-  {
-    journal:"Age Ageing", year:"2026", pmid:"43126474",
-    author:"Ansah JP et al.", pubdate:"30.11.2026",
-    added:"02.12.2026",
-    title:"Pflegende Angehörige bei Demenz: Kosten heute und morgen",
-    sum:"Schätzung der Opportunitätskosten für informelle Demenzbetreuung in den USA durch Kombination verlorener Arbeits- und Freizeit sowie Projektion bis 2050.",
-    result:"2022 betrug der mittlere jährliche Opportunitätskostenbetrag pro Pflegebedürftigem mit Demenz 32.479 USD (95%-KI: 28.025–36.932 USD), national insgesamt 164,4 Mrd. USD (95%-UI: 143,9–186,7 Mrd. USD). Ohne Intervention steigen die Kosten bis 2050 auf 280,0 Mrd. USD (229,7–342,9 Mrd. USD). Reduzierte kognitive Verschlechterung oder technologiegestützte Pflegeleistungen könnten Kosten senken; erhöhte Langlebigkeit oder reduzierten Zugang zu formalen Leistungen würden sie substantiell erhöhen.",
-    transfer:"USA-Daten; Übertragbarkeit begrenzt durch andere Finanzierungssysteme, aber Größenordnung der Belastung versorgungsrelevant"
-  },
-  {
-    journal:"PeerJ", year:"2026", pmid:"43129353",
-    author:"He Y et al.", pubdate:"29.11.2026",
-    added:"03.12.2026",
-    title:"Internetgestützte Nachsorge bei Neugeborenen: Sicherheit und Lebensqualität der Eltern",
-    sum:"Retrospektive Kohortenstudie zu internetgestütztem Follow-up versus konventioneller Sprechstunde nach operativer Behandlung von nekrotisierender Enterokolitis.",
-    result:"233 Neugeborene mit Eltern; bei internetgestütztem Follow-up kein signifikanter Unterschied beim Wiederoperationsrisiko innerhalb 12 Monate (Hazard Ratio 1,04; 95%-KI 0,61–1,77); Rückfallraten und Komplikationen ähnlich. Betreuer in der Internetgruppe berichteten durchgehend höhere PedsQL-Familienbelastungswerte und höhere Selbstwirksamkeit beim Stomaschutz von Monat 1–12 nach Entlassung.",
-    transfer:"China, tertiäre pädiatrische Zentren; auch deutsches Setting denkbar, strukturelles Internet-Monitoring etabliert"
-  },
-  {
-    journal:"Int J Med Sci", year:"2026", pmid:"43129155",
-    author:"Wu CJ et al.", pubdate:"13.11.2026",
-    added:"03.12.2026",
-    title:"Schichtdienst bei Pflegekräften: Schlafqualität, Müdigkeit und ihre Mechanismen",
-    sum:"Querschnittstudie mit 351 Schichtpflegekräften aus Taiwan zu Zusammenhängen zwischen Schlafqualität, Schläfrigkeit, Depression, Fatigue und Aufmerksamkeit mittels Mediationsanalyse.",
-    result:"Schlafqualität korrelierte positiv mit Depression, Fatigue und Schläfrigkeit, negativ mit Aufmerksamkeit. Mediationsanalyse: Schlafqualität war direkt mit Depression, Fatigue und Aufmerksamkeit assoziiert. Nach Kontrolle für Demografie war die Assoziation zwischen Schlafqualität und Schläfrigkeit statistisch durch Fatigue und Aufmerksamkeit erklärt. Empfohlen: angemessene Arbeitszeiten, mindestens 3 Ruhetage, Gesundheitserziehung.",
-    transfer:"Taiwan-Daten; Schichtarbeitsproblematik universal, Befunde für deutsche Pflegekräfte relevant"
-  },
-  {
-    journal:"PLoS One", year:"2026", pmid:"43019320",
-    author:"Kolhe NV et al.", pubdate:"12.11.2026",
-    added:"12.11.2026",
-    title:"Hämodialyse, Peritonealdialyse, Heimdialyse: wirkliche Kosten im NHS",
-    sum:"Mikrokosten-Analyse aller Dialysemodalitäten in einem englischen Universitätsklinikum 2023/24 mit vollständiger Kostenallokation für Personal, Verbrauchsmaterial, Infrastruktur und Gemeinkosten.",
-    result:"Jährliche Behandlungskosten pro Patient: ICHD 25.598 £, SHD 26.678 £, CAPD 16.573 £, CCPD 36.859 £, AAPD 41.085 £, HHD 3×/Woche 18.320 £, 4×/Woche 24.427 £, 5×/Woche 30.534 £. CAPD und 3×wöchentlich HHD hatten niedrigste Kosten. 5×wöchentlich HHD zeigte kleine negative Benchmark-Marge; 3- und 4×wöchentlich HHD positive Margen gegen NHS-Best-Practice-Tariff.",
-    transfer:"Großbritannien, NHS-System; deutsche Adaption möglich bei Kostenflüssen der gesetzlichen Krankenversicherung"
-  },
-  {
-    journal:"J Nurs Manag", year:"2026", pmid:"43127855",
-    author:"Guo C et al.", pubdate:"2026",
-    added:"03.12.2026",
-    title:"Vereinbarkeit bei Pflegekräften: Überqualifikation, berufliche Identität und Konfliktrollen",
-    sum:"Querschnittsstudie mit 474 Pflegekräften in China zu Faktoren des Work-Family-Conflict mit Fokus auf Überqualifikation, berufliche Identität und innergruppen/außergruppen-Dynamiken.",
-    result:"Work-Family-Conflict war erhöht bei 6–10 Jahren Betriebszugehörigkeit, &gt;61 Arbeitsstunden/Woche, zwei Nachtschichten/Woche. Überqualifikation zeigte signifikant positive Assoziation mit Konflikt (unstandardisierter Gesamteffekt 0,642, standardisiert 0,36, p&lt;0,001). Berufliche Identität (indirekter Effekt 0,117, p&lt;0,05) und Innergruppen/Außengruppen-Dynamiken (indirekter Effekt 0,180, p&lt;0,05) vermittelten 46,26% des Gesamteffekts.",
-    transfer:"China, aber Work-Family-Conflict universell; Überqualifikation und Schichtbelastung auch in Deutschland problem"
+    journal:"Midwifery", year:"2026", pmid:"42998658",
+    author:"Cnossen MC et al.", pubdate:"02.11.2026",
+    added:"07.11.2026",
+    title:"Continuity-Modell in der Hebammenhilfe: Kosteneffektivität gegenüber Regelversorgung",
+    sum:"Vergleich der tatsächlichen Kosten zwischen Caseload-Hebammenhilfe (kontinuierliche Betreuung durch eine Hebamme) und Standardversorgung für Frauen mit Risiken niedrigem Risiko in den Niederlanden.",
+    result:"Bei rückerstatteten Kosten spart Caseload-Modell 17 % (€3644 vs. €4404 pro Klientin). Da Caseload-Hebammen jedoch doppelt so viel Zeit pro Klientin aufwenden, betragen die realen Kosten 28 % mehr (€5632 vs. €4404). Referrals und Geburtsmodi unterschieden sich nicht wesentlich.",
+    transfer:"Niederlande, vergleichbares Versicherungssystem wie Deutschland"
   },
 ];
 // === STUDIES-BLOCK-ENDE ===
@@ -2533,7 +2488,7 @@ const ZUL_DIGA = 0;
 
 // Beitraege aus dem MVF-Archiv zum Thema — taeglich von scripts/newsfeed.py
 // === NEWS-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const NEWS_STAND = "04.12.2026";
+const NEWS_STAND = "05.12.2026";
 const NEWS = [
   {titel:"Verpflegung in Pflegeheimen: vdek und DIP starten Projekt MAHLZEIT!", datum:"2026-11-16", url:"https://www.monitor-versorgungsforschung.de/news/verpflegung-in-pflegeheimen-vdek-und-dip-starten-projekt-mahlzeit/"},
   {titel:"Pflege in der Krankenhausreform: DBfK fordert feste Vorgaben", datum:"2026-11-16", url:"https://www.monitor-versorgungsforschung.de/news/pflege-in-der-krankenhausreform-dbfk-fordert-feste-vorgaben/"},
@@ -2543,7 +2498,7 @@ const NEWS = [
 // Fremde Pressemeldungen zum Thema — taeglich von scripts/newsfeed.py
 // === PRESSE-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
 const PRESSE = [
-  {titel:"Pressetermin: Sepsis erkennen, Leben retten: Was Kölner Angehörige und Pflegende wissen sollten", datum:"2026-11-10", url:"http://idw-online.de/de/news880568", quelle:"idw"},
+  {titel:"Einigung bei der Pflegereform: Sicherheit und Verlässlichkeit für Pflegebedürftige und ihre Angehörigen", datum:"2026-12-04", url:"https://www.presseportal.de/pm/181322/6403853", quelle:"presseportal.de"},
 ];
 // === PRESSE-BLOCK-ENDE ===
 
