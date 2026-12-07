@@ -2453,7 +2453,7 @@ const DB = [
 
 // Momentaufnahme neuester Studien (PubMed, nach Datum sortiert) — deutsche Zusammenfassungen
 // === STUDIES-BLOCK-START (taeglich 06:00 Uhr von GitHub Actions ersetzt) ===
-const SNAP_DATE = "7. Dez. 2026, 05:01 Uhr";
+const SNAP_DATE = "7. Dez. 2026, 05:22 Uhr";
 const SNAP_STATUS = "neu";
 const STUDIES = [
   {
@@ -2464,6 +2464,15 @@ const STUDIES = [
     sum:"Machbarkeitsstudie eines digitalen Pharmazie-Monitoring-Systems (TCC-ADEPT) zur Detektion arzneimittelbezogener Schäden in australischen Altenheimen; 29 Bewohner (Mittelalter 86 Jahre) über 12 Wochen mit digitalen Biomarkern, klinischen und Aktivitätsdaten.",
     result:"Signifikante Abnahme unerwünschter Ereignisse von 45 (baseline) auf 27 (12 Wochen; p=0,04). Keine signifikanten Unterschiede in Symptomscores, Arzneimittelgebrauch, kognitiven Scores, Schlaf und körperlicher Aktivität. Apotheker stellte 25 Empfehlungen an Hausärzte, davon wurden 52% (n=13) implementiert. Qualitative Interviews zeigten positive Bewertung des Services durch Bewohner, Angehörige, Personal und Management; Absicht zur Fortsetzung geäußert. Machbarkeit ist gegeben, aber kontrollierte Studien nötig zur Bestimmung von Effekten.",
     transfer:"Australien, vergleichbares Altenheim-Setting – Digitalisierungskonzept übertragbar, Datenschutzaspekte prüfen."
+  },
+  {
+    journal:"Age Ageing", year:"2026", pmid:"43133791",
+    author:"Picher-Martínez M et al.", pubdate:"30.11.2026",
+    added:"04.12.2026",
+    title:"Bewegungsprogramm mit Spielelementen: Verbesserung der Funktionsfähigkeit im Pflegeheim",
+    sum:"14-wöchiges Trainingsprogramm mit spielerischen Elementen für Heimbewohner ab 75 Jahren auf Verbesserung der intrinsischen Kapazität und funktionalen Leistung.",
+    result:"FEXO verbesserte den Composite Score der intrinsischen Kapazität um 1,74 Punkte (95%-KI 1,05–2,43; p&lt;0,001) und die Subdomänen Lokomotion, psychologisches Wohlbefinden und Sinnesfunktionen signifikant (alle p&lt;0,001). Beim Timed Up &amp; Go erreichte die Interventionsgruppe −14,6 Sekunden, bei Ganggeschwindigkeit +0,17 m/s, beim Five-Times Sit-to-Stand −14,3 Sekunden, bei Berg Balance Scale +11,2 Punkte, Functional Reach +8,0 cm (alle p&lt;0,01). Die Wartelisten-Kontrollgruppe verschlechterte sich in beiden Rahmen. Adhärenzrate 86,4%, keine attributablen Nebenwirkungen. Die Intervention hält Bewohner körperlich aktiv und beugt dem Abbau unter Routineversorgung vor.",
+    transfer:"Spanien, 4 Pflegeheime – Spielelemente fördern Adhärenz und Umsetzbarkeit."
   },
   {
     journal:"JMIR Med Inform", year:"2026", pmid:"43131512",
@@ -2484,15 +2493,6 @@ const STUDIES = [
     transfer:"Kanada (Ontario), vergleichbare Versorgungsstrukturen – Implementierungserfahrung übertragbar."
   },
   {
-    journal:"Age Ageing", year:"2026", pmid:"43133791",
-    author:"Picher-Martínez M et al.", pubdate:"30.11.2026",
-    added:"04.12.2026",
-    title:"Bewegungsprogramm mit Spielelementen: Verbesserung der Funktionsfähigkeit im Pflegeheim",
-    sum:"14-wöchiges Trainingsprogramm mit spielerischen Elementen für Heimbewohner ab 75 Jahren auf Verbesserung der intrinsischen Kapazität und funktionalen Leistung.",
-    result:"FEXO verbesserte den Composite Score der intrinsischen Kapazität um 1,74 Punkte (95%-KI 1,05–2,43; p&lt;0,001) und die Subdomänen Lokomotion, psychologisches Wohlbefinden und Sinnesfunktionen signifikant (alle p&lt;0,001). Beim Timed Up &amp; Go erreichte die Interventionsgruppe −14,6 Sekunden, bei Ganggeschwindigkeit +0,17 m/s, beim Five-Times Sit-to-Stand −14,3 Sekunden, bei Berg Balance Scale +11,2 Punkte, Functional Reach +8,0 cm (alle p&lt;0,01). Die Wartelisten-Kontrollgruppe verschlechterte sich in beiden Rahmen. Adhärenzrate 86,4%, keine attributablen Nebenwirkungen. Die Intervention hält Bewohner körperlich aktiv und beugt dem Abbau unter Routineversorgung vor.",
-    transfer:"Spanien, 4 Pflegeheime – Spielelemente fördern Adhärenz und Umsetzbarkeit."
-  },
-  {
     journal:"Soc Sci Med", year:"2026", pmid:"43078007",
     author:"Cheneau A et al.", pubdate:"19.11.2026",
     added:"24.11.2026",
@@ -2501,20 +2501,29 @@ const STUDIES = [
     result:"Frauen waren in der Praxis stärker als Pflegende tätig, aber berichten gleiche oder niedrigere Bereitschaft als Männer, intensive Pflege zu übernehmen. Bei persönlicher Pflege eines Elternteils verschwand die Geschlechtslücke nach Kontrolle für Opportunitätskosten; bei Ehepartner erst nach Einbezug von Pflegenormen; bei Haushaltsaufgaben persistierte die niedrigere Frauenbereitschaft auch nach Vollkontrolle und deutet auf vergeschlechtlichte unbezahlte Arbeitsteilung hin. Ergebnis bestätigt eine ‚caring-by-default'-Interpretation: Frauen leisten mehr Pflege aus Verpflichtung statt Präferenz – geschlechtsneutrale Pflegepolitik wird das nicht lösen.",
     transfer:"Frankreich, Steuerfinanzierung und bedarfsorientiert – europäisches Kontext,politische Implikationen für Pflegeinfrastruktur."
   },
+  {
+    journal:"Soc Sci Med", year:"2026", pmid:"43050911",
+    author:"Pedersen PV", pubdate:"17.11.2026",
+    added:"18.11.2026",
+    title:"Palliativversorgung bei Obdachlosen und Substanzabhängigen: wie Pflegekräfte Bedarf erkennen",
+    sum:"Ethnographische Feldstudie mit Interviews bei dänischen Pflegekräften, die untersucht, wie Pflegefachpersonen den Palliativbedarf von Menschen mit Obdachlosigkeit und schwerem Substanzgebrauch erkennen und einschätzen.",
+    result:"Pflegekräfte entwickelten adaptive, beziehungsabhängige Einschätzungsprozesse (\"Careographies\"), die aber fragil waren und kollabieren konnten. Schwierigkeiten entstanden durch multimorbide Verläufe, unsichere Krankheitsverläufe, fehlende Vertrauensbeziehungen und fragmentierte Verantwortung. Trotz pflegerischen Bemühens gelang es oft nicht, Verschlechterung in Palliativindikatoren zu erkennen oder in Versorgungshandeln zu übersetzen.",
+    transfer:"Dänemark - Pflegeperspektive auf vulnerable Gruppen; Befunde zu relationalen Einschätzungsprozessen sind auf deutsches Versorgungssystem übertragbar"
+  },
 ];
 // === STUDIES-BLOCK-ENDE ===
 
 // Offene Foerderausschreibungen zum Thema — taeglich von scripts/radar_hinweis.py
 // === RADAR-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const RADAR_STAND = "03.12.2026";
+const RADAR_STAND = "07.12.2026";
 const RADAR_URL = "https://wissen.m-vf.de/ausschreibungen.html#pflege";
 const RADAR_EIGENES = 3;
 const RADAR_ZUHAUSE = false;
-const RADAR_FRISTEN = [["2026-12-31"], ["2027-01-20"], ["2027-01-07"], [], [], [], [], [], ["2027-01-08"], [], [], ["2027-01-07", "2027-01-26", "2027-01-26", "2027-05-07", "2027-01-27"], ["2027-01-07", "2027-01-07", "2027-01-07", "2027-01-25", "2027-05-25", "2027-01-25", "2027-01-11", "2027-02-11"], ["2027-03-10", "2027-02-03", "2027-02-03"], ["2027-01-27", "2027-03-10"], [], [], ["2026-12-14"], [], ["2027-01-11", "2027-01-08"]];
+const RADAR_FRISTEN = [["2026-12-31"], ["2027-01-20"], ["2027-01-07", "2027-02-11"], [], [], [], [], [], ["2027-01-08"], [], ["2026-12-31"], ["2027-01-07", "2027-01-26", "2027-01-26", "2027-05-07"], ["2027-01-07", "2027-01-07", "2027-01-25", "2027-01-25", "2027-01-11", "2027-01-07", "2027-01-11", "2027-01-07"], [], [], [], [], ["2026-12-14", "2027-01-11", "2027-01-08", "2027-01-08", "2027-01-08"], ["2027-01-26"], ["2027-01-20", "2027-01-11", "2027-01-08"]];
 // === RADAR-BLOCK-ENDE ===
 
 // === ZULASSUNG-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const ZUL_STAND = "06.12.2026";
+const ZUL_STAND = "07.12.2026";
 const ZUL_EIGENE = 0;
 const ZUL_GUTACHTEN = 0;
 const ZUL_ZULASSUNG = 0;
