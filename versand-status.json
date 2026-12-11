@@ -1,33 +1,33 @@
 {
  "hub": "Knowledge-Hub Pflege & Langzeitversorgung",
  "domain": "pflege.m-vf.de",
- "datum": "2026-12-10",
+ "datum": "2026-12-11",
  "stand": "terminiert",
- "titel": "MVF Pflege-Newsletter 10.12.2026",
- "betreff": "Neueste Studien - Pflege und Langzeitversorgung – 10. Dezember 2026",
+ "titel": "MVF Pflege-Newsletter 11.12.2026",
+ "betreff": "Neueste Studien - Pflege und Langzeitversorgung – 11. Dezember 2026",
  "anzahl": 6,
  "pmids": [
-  "43159412",
-  "43159325",
-  "43155752",
-  "43155598",
-  "43155525",
-  "43150080"
+  "43165729",
+  "43165509",
+  "43165081",
+  "43164129",
+  "43163350",
+  "43163301"
  ],
- "kampagne": "https://us6.admin.mailchimp.com/campaigns/edit?id=9100478",
- "termin_utc": "2026-12-10T09:00:00+00:00",
+ "kampagne": "https://us6.admin.mailchimp.com/campaigns/edit?id=9100504",
+ "termin_utc": "2026-12-11T09:00:00+00:00",
  "empfaenger": 13,
  "listengroesse": 5841,
  "beanstandungen": [],
  "aussortiert": [],
  "pool": {
   "geholt": 220,
-  "bekannt": 87,
-  "pool": 52,
+  "bekannt": 92,
+  "pool": 55,
   "gewaehlt": 6,
   "neu": 6
  },
  "rubriken": {
-  "news": "c3d461f8f9db183d"
+  "news": "71d7e11789eb4f0c"
  }
 }
