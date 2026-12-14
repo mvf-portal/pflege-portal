@@ -2453,7 +2453,7 @@ const DB = [
 
 // Momentaufnahme neuester Studien (PubMed, nach Datum sortiert) — deutsche Zusammenfassungen
 // === STUDIES-BLOCK-START (taeglich 06:00 Uhr von GitHub Actions ersetzt) ===
-const SNAP_DATE = "14. Dez. 2026, 05:01 Uhr";
+const SNAP_DATE = "14. Dez. 2026, 05:22 Uhr";
 const SNAP_STATUS = "neu";
 const STUDIES = [
   {
@@ -2464,6 +2464,24 @@ const STUDIES = [
     sum:"Norwegische RCT mit 301 Schlaganfall-Patienten und 261 pflegenden Angehörigen: Vergleich von 18 Monaten Case-Management durch Schlaganfall-Koordinator (n=152) versus Standardversorgung (n=149).",
     result:"Keine statistisch signifikanten Unterschiede bei Gesamtkosten (Intervention: 28.663 EUR, Kontrolle: 25.191 EUR, p=0,47), Kostenverteilung zwischen Primär- und Spitalpflege oder Belastung der Angehörigen (Betreuungszeit Intervention 5,7 h/Woche vs. Kontrolle 4,1 h, p=0,082; Stress-Score ähnlich, p=0,52). Strukturiertes Follow-up reduzierte weder Kosten noch Angehörigenbelastung.",
     transfer:"Norwegen, Versicherungssystem ähnlich deutschem, vergleichbare Dezentralisierung der Nachsorge"
+  },
+  {
+    journal:"Front Public Health", year:"2026", pmid:"43168664",
+    author:"Duan S et al.", pubdate:"26.11.2026",
+    added:"11.12.2026",
+    title:"Welche Bewegung hält Heimbewohner fit: Kombination und Dosis wirken stärker",
+    sum:"Systematische Übersicht und Netzwerk-Metaanalyse von 24 Studien zu Bewegungsprogrammen für Balance-Verbesserung bei älteren Bewohnern in Langzeitpflegeeinrichtungen.",
+    result:"Kombinierte Bewegungstraining bei etwa 710 MET-min/Woche zeigte die beste Wirkung auf Balancefunktion (MD=4,72, 95%-KI 3,23–6,2). Allgemein zeigte sich eine dosisabhängige Beziehung mit Bestwert bei etwa 900 MET-min/Woche. Alter, Geschlecht, BMI und Interventionsdauer zeigten keine signifikanten Moderatoreffekte.",
+    transfer:"Internationale Studien, Effekte körperlicher Aktivität unabhängig von Versicherungssystem, auf deutsche Heime übertragbar"
+  },
+  {
+    journal:"Front Neurol", year:"2026", pmid:"43168590",
+    author:"Abdullahi A et al.", pubdate:"26.11.2026",
+    added:"11.12.2026",
+    title:"Häusliches Training für Parkinson-Patienten: Effekte auf Alltag, Motorik und Sturzrisiko",
+    sum:"Metaanalyse von 25 Studien zu Effektivität häuslicher Bewegungsprogramme mit oder ohne Virtual Reality/Telerehabilitation bei Parkinson-Patienten.",
+    result:"Experimentalgruppe zeigte signifikante Verbesserungen bei ADL (SMD=–0,78, p=0,003), Lebensqualität (SMD=–0,29, p=0,003), Motorik (MD=–1,89, p&lt;0,00001), Balance-Sicherheit (MD=23,29, p&lt;0,00001), Sturzraten (MD=0,64, p=0,008) und Sturzangst (MD=–3,04, p&lt;0,00001). Häusliches Training ist eine praktikable Alternative zu klinischem Training.",
+    transfer:"Internationale Studien, Versorgungsergebnis unabhängig von Finanzierungssystem"
   },
   {
     journal:"Scand J Caring Sci", year:"2026", pmid:"43168304",
@@ -2484,37 +2502,28 @@ const STUDIES = [
     transfer:"Türkei - Befunde zu Rollen, Belastung und Organisationsgrenzen sind typisch für Systeme mit Ressourcenmangel"
   },
   {
-    journal:"Front Public Health", year:"2026", pmid:"43168664",
-    author:"Duan S et al.", pubdate:"26.11.2026",
+    journal:"J Korean Acad Nurs", year:"2026", pmid:"43168299",
+    author:"Bang U et al.", pubdate:"13.11.2026",
     added:"11.12.2026",
-    title:"Welche Bewegung hält Heimbewohner fit: Kombination und Dosis wirken stärker",
-    sum:"Systematische Übersicht und Netzwerk-Metaanalyse von 24 Studien zu Bewegungsprogrammen für Balance-Verbesserung bei älteren Bewohnern in Langzeitpflegeeinrichtungen.",
-    result:"Kombinierte Bewegungstraining bei etwa 710 MET-min/Woche zeigte die beste Wirkung auf Balancefunktion (MD=4,72, 95%-KI 3,23–6,2). Allgemein zeigte sich eine dosisabhängige Beziehung mit Bestwert bei etwa 900 MET-min/Woche. Alter, Geschlecht, BMI und Interventionsdauer zeigten keine signifikanten Moderatoreffekte.",
-    transfer:"Internationale Studien, Effekte körperlicher Aktivität unabhängig von Versicherungssystem, auf deutsche Heime übertragbar"
-  },
-  {
-    journal:"Front Neurol", year:"2026", pmid:"43168590",
-    author:"Abdullahi A et al.", pubdate:"26.11.2026",
-    added:"11.12.2026",
-    title:"Häusliches Training für Parkinson-Patienten: Effekte auf Alltag, Motorik und Sturzrisiko",
-    sum:"Metaanalyse von 25 Studien zu Effektivität häuslicher Bewegungsprogramme mit oder ohne Virtual Reality/Telerehabilitation bei Parkinson-Patienten.",
-    result:"Experimentalgruppe zeigte signifikante Verbesserungen bei ADL (SMD=–0,78, p=0,003), Lebensqualität (SMD=–0,29, p=0,003), Motorik (MD=–1,89, p&lt;0,00001), Balance-Sicherheit (MD=23,29, p&lt;0,00001), Sturzraten (MD=0,64, p=0,008) und Sturzangst (MD=–3,04, p&lt;0,00001). Häusliches Training ist eine praktikable Alternative zu klinischem Training.",
-    transfer:"Internationale Studien, Versorgungsergebnis unabhängig von Finanzierungssystem"
+    title:"Individualisierte Hebammenberatung senkt Angst vor Geburt und Kaiserschnittrate",
+    sum:"Vergleich von 25 schwangeren Frauen mit vier Einzelberatungssitzungen durch Hebammen vs. 27 Frauen mit Routineunterricht zur Geburtsvorbereitung auf Angst, Geburtsbereitschaft und Geburtsergebnisse.",
+    result:"Nach Anpassung auf Baseline-Werte: Angst vor Geburt signifikant niedriger in der Interventionsgruppe (F=18,14, p&lt;0,001, partielles η²=0,29). Kaiserschnittrate deutlich niedriger (4,0% vs. 48,2%, p&lt;0,05). Epiduralanalgesie seltener, Rooming-in und Stillen (exklusiv/kombiniert) häufiger (alle p&lt;0,05). Geburtsbereitschaft unterschied sich nicht (F=1,04, p=0,314).",
+    transfer:"Südkorea, aber hebammengeleitete Individualberatung in Schwangerschaft ist international etabliert."
   },
 ];
 // === STUDIES-BLOCK-ENDE ===
 
 // Offene Foerderausschreibungen zum Thema — taeglich von scripts/radar_hinweis.py
 // === RADAR-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const RADAR_STAND = "10.12.2026";
+const RADAR_STAND = "14.12.2026";
 const RADAR_URL = "https://wissen.m-vf.de/ausschreibungen.html#pflege";
 const RADAR_EIGENES = 3;
 const RADAR_ZUHAUSE = false;
-const RADAR_FRISTEN = [["2026-12-31"], ["2027-01-20"], ["2027-01-07", "2027-02-11"], [], [], [], [], [], ["2027-01-08"], [], [], ["2027-01-07", "2027-01-26", "2027-01-26", "2027-05-07"], ["2027-01-07", "2027-01-07", "2027-01-07", "2027-01-25", "2027-01-25", "2027-01-07", "2027-01-07", "2027-02-09"], ["2027-03-10", "2027-02-03", "2027-02-03"], ["2027-01-27", "2027-03-10"], [], [], ["2026-12-14", "2027-01-11", "2027-01-08", "2027-01-08", "2027-01-08", "2027-01-07"], ["2027-02-19"], ["2027-01-11", "2027-01-20", "2027-01-08", "2027-01-08", "2027-01-08"]];
+const RADAR_FRISTEN = [["2026-12-31"], ["2027-01-20"], ["2027-01-07", "2027-02-11"], [], [], [], [], [], ["2027-01-08"], [], [], ["2027-01-07", "2027-01-26", "2027-01-26"], ["2027-01-07", "2027-01-07", "2027-01-07", "2027-01-25", "2027-01-25", "2027-01-29", "2027-01-11", "2027-01-07"], ["2027-03-10"], [], [], [], ["2026-12-14", "2027-01-11", "2027-01-08", "2027-01-08", "2027-01-08", "2027-01-07"], ["2027-02-19"], ["2027-01-20", "2027-01-11", "2027-01-08", "2027-01-08", "2027-02-10", "2027-03-05"]];
 // === RADAR-BLOCK-ENDE ===
 
 // === ZULASSUNG-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const ZUL_STAND = "13.12.2026";
+const ZUL_STAND = "14.12.2026";
 const ZUL_EIGENE = 0;
 const ZUL_GUTACHTEN = 0;
 const ZUL_ZULASSUNG = 0;
