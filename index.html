@@ -2453,71 +2453,53 @@ const DB = [
 
 // Momentaufnahme neuester Studien (PubMed, nach Datum sortiert) — deutsche Zusammenfassungen
 // === STUDIES-BLOCK-START (taeglich 06:00 Uhr von GitHub Actions ersetzt) ===
-const SNAP_DATE = "13. Dez. 2026, 05:01 Uhr";
+const SNAP_DATE = "14. Dez. 2026, 05:01 Uhr";
 const SNAP_STATUS = "neu";
 const STUDIES = [
   {
-    journal:"Psychogeriatrics", year:"2027", pmid:"43167935",
-    author:"Huang MH et al.", pubdate:"Jan. 2027",
+    journal:"BMJ Open", year:"2026", pmid:"43172755",
+    author:"Langlo SR et al.", pubdate:"11.12.2026",
     added:"11.12.2026",
-    title:"Neue und verschlimmerte Demenzsymptome: Belastung und Depression bei pflegenden Angehörigen stärker gefährdet",
-    sum:"Taiwanische Längsschnittstudie mit 979 pflegenden Angehörigen von Demenzkranken; Verfolgung neuropsychiatrischer Symptomveränderungen (Entstehung, Remission, Persistierung, Verschlimmerung) über 12 Monate.",
-    result:"Jede neu auftretende neuropsychiatrische Symptom-Domäne assoziiert mit höherer Belastung (Zarit Burden Interview β = 1,36; 95%-KI 0,87–1,86) und Depression (CES-D β = 0,86; 95%-KI 0,49–1,22). Persistierende Symptomverschlimmerung verstärkt Belastung (β = 1,91) und Depression (β = 0,96) noch stärker. Tracking von Symptomübergängen klinisch aussagekräftiger als Gesamtschwere.",
-    transfer:"Taiwan, Längsschnittstudie mit Effektmaßen; pflegende Angehörige sind Zielgruppe"
+    title:"Follow-up durch Schlaganfall-Koordinator: Keine Kostenersparnis, keine Entlastung für pflegende Angehörige",
+    sum:"Norwegische RCT mit 301 Schlaganfall-Patienten und 261 pflegenden Angehörigen: Vergleich von 18 Monaten Case-Management durch Schlaganfall-Koordinator (n=152) versus Standardversorgung (n=149).",
+    result:"Keine statistisch signifikanten Unterschiede bei Gesamtkosten (Intervention: 28.663 EUR, Kontrolle: 25.191 EUR, p=0,47), Kostenverteilung zwischen Primär- und Spitalpflege oder Belastung der Angehörigen (Betreuungszeit Intervention 5,7 h/Woche vs. Kontrolle 4,1 h, p=0,082; Stress-Score ähnlich, p=0,52). Strukturiertes Follow-up reduzierte weder Kosten noch Angehörigenbelastung.",
+    transfer:"Norwegen, Versicherungssystem ähnlich deutschem, vergleichbare Dezentralisierung der Nachsorge"
   },
   {
-    journal:"J Clin Sleep Med", year:"2026", pmid:"43167484",
-    author:"Vallières A et al.", pubdate:"10.12.2026",
-    added:"10.12.2026",
-    title:"Schlafstörungen bei Schichtarbeit: Kognitives Arousal und fehlerhafte Schlaferwartungen als Risikofaktoren",
-    sum:"Studie mit 661 norwegischen Pflegekräften untersuchte, ob dysfunktionale Schlaferwartungen und kognitives Arousal mit Schlafstörungen bei Schichtarbeit verbunden sind.",
-    result:"Pflegekräfte mit wahrscheinlicher Schlafstörung berichteten deutlich höheres kognitives Arousal (d = 0,73–1,02) und maladaptive Schlaferwartungen. Nachtschicht, kognitives Arousal und fehlerhafte Schlaferwartungen erklärten gemeinsam 36 % der Varianz. Effektstärken sind moderate bis large.",
-    transfer:"Norwegen, vergleichbares europäisches Gesundheitssystem, direkter Bezug zur Pflegefachkraft-Arbeitsbelastung"
-  },
-  {
-    journal:"Palliat Support Care", year:"2026", pmid:"43164426",
-    author:"Benson JJ et al.", pubdate:"10.12.2026",
-    added:"10.12.2026",
-    title:"Peer-gestützte Trauer nach Demenzbegleitung: Wie geteilte Erfahrung Sinn ermöglicht",
-    sum:"Qualitative Studie (konstruktivistische Grounded Theory) mit 65 trauernden Angehörigen von verstorbenen Demenzkranken; Analyse von Interviews (n=41) und Facebook-Gruppe-Beiträgen zu einem Peer-Storytelling-Intervention (Caregiver Speaks).",
-    result:"Drei miteinander verbundene soziale Prozesse förderten Sinnfindung: Geteilte Erfahrung reduzierte Isolation, Validierung ermöglichte Neubewertung von Entscheidungen und Normalisierung schwieriger Gefühle, Zugehörigkeit bot nachhaltigen, nicht wertendem sozialen Raum. Anfälligkeit (Vulnerability) lag allen drei Prozessen zugrunde. Eine Minderheit empfand Misalignment durch relationale Komplexität oder Format-Mismatch.",
-    transfer:"USA – Hospice und Facebook; Peer-Modell in Deutschland entwicklungsbedürftig"
-  },
-  {
-    journal:"Br J Community Nurs", year:"2026", pmid:"43152708",
-    author:"Chamanga E et al.", pubdate:"02.12.2026",
-    added:"08.12.2026",
-    title:"Psychische Erkrankung bei Gemeindekrankenpflegekräften: Prävalenz und Zusammenhang mit Arbeitsbelastung",
-    sum:"Vergleichende Analyse von Daten des britischen Nursing and Midwifery Council und neun NHS Trusts (2017–2025) zu psychischen Erkrankungen im Community Nursing.",
-    result:"Psychische Erkrankung und Muskel-Skelett-Störungen waren häufigste Gründe für arbeitsmedizinische Überweisungen. In zwei Trusts mit verwertbaren Daten hatten Pflegekräfte in Bands 5–7 die meisten Krankheitstage wegen psychischer Belastung; einige wurden dem NMC gemeldet oder aus dem Register gestrichen. Exakte Prävalenz nicht bestimmbar (fehlende Denominator-Daten).",
-    transfer:"Großbritannien, Sekundärdaten ohne Fallzahlen-Adjust; deutsche Datengrundlagen fehlen"
-  },
-  {
-    journal:"Nurs Open", year:"2026", pmid:"43167558",
-    author:"Tsai LH et al.", pubdate:"Dez. 2026",
-    added:"10.12.2026",
-    title:"Blended Praktikum in der Pflegefachausbildung: Bessere Bewältigungsstrategien, höhere Selbstwirksamkeit",
-    sum:"Taiwanische Kohortenstudie mit 396 Pflegestudierenden; Vergleich konventionelles 7-Wochen-Praktikum (n=257) mit Blended-Modell (4,5 Wochen Präsenz + 2,5 Wochen synchroner Online-Unterricht, COVID-19-bedingt).",
-    result:"Wahrgenommene Gesamtbelastung unterschied sich nicht signifikant. Blended-Gruppe berichtete signifikant häufiger adaptive Bewältigung (Optimismus, Problemlösen, Umdeutung; p&lt;0,01) und weniger Vermeidung. Blended-Gruppe zeigte höhere Selbsteinschätzung der klinischen Kompetenz in Management-, Selbstwachstums- und Positivitätsskalen (p&lt;0,01).",
-    transfer:"Taiwan, aber Modell der hybriden Praktika und Bewältigungsinstrumente auf deutsche Ausbildung übertragbar"
-  },
-  {
-    journal:"BMC Geriatr", year:"2026", pmid:"43167627",
-    author:"Huang R et al.", pubdate:"08.10.2026",
-    added:"10.12.2026",
-    title:"Apotheker-Hausbesuche für alte Menschen: Verbesserung der Medikamenten-Organisation und Blutdruckeinstellung",
-    sum:"Chinesische Studie mit 460 älteren Patienten (Durchschnittsalter 67,5 Jahre) zur Wirkung von Apothekerberatung bei Hausbesuchen auf die Verwaltung der Hausapotheke und Hypertonie-Kontrolle.",
-    result:"Apotheker fanden vor Beratung: 77,0 % keine Klassifikation, 41,7 % fehlende Originalverpackung, 38,5 % Arzneimittel mit ähnlichen Wirkstoffen. Nach Besuchen verbesserte sich die Lagerung deutlich; Patienten erhielten Schulung zu sachgerechter Einnahme. Bluthochdruck besser kontrolliert bei Nichtbeschäftigung, Nichtraucher und Präferenz für bitter.",
-    transfer:"China, System mit Eigenverantwortung der Familie – begrenzte Übertragung auf deutsche Pflegekontexte"
-  },
-  {
-    journal:"BMC Health Serv Res", year:"2026", pmid:"43167817",
-    author:"Anantapong K et al.", pubdate:"18.09.2026",
+    journal:"Scand J Caring Sci", year:"2026", pmid:"43168304",
+    author:"Martinsen B et al.", pubdate:"Dez. 2026",
     added:"11.12.2026",
-    title:"Unterschiedliche Vorstellungen zum Lebensende: Was alte Menschen wünschen vs. was Angehörige annehmen",
-    sum:"Thailändische Querschnittsstudie mit 480 Dyaden (alte Menschen ≥60 Jahre und ihre pflegenden Angehörigen) zu Einstellungen gegenüber Versorgungsplanung am Lebensende und Konkordanz.",
-    result:"Alte Menschen legten größeres Gewicht auf Informationen, Mitentscheidung, Symptomlinderung, Familienpräsenz und Sterben zu Hause als Angehörige annahmen. Konkordanz in 15 Haltungs-Items nur schwach bis mäßig (quadratisches gewichtetes Kappa 0,205–0,477). 49 % der älteren Menschen wollten Versorgungsplanung aufschieben, bis persönliche Angelegenheiten geklärt sind. Angehörige unterschätzten die Sterbewünsche der älteren Menschen systematisch.",
-    transfer:"Thailand – andere Familienkultur; Befund zur Kommunikationslücke aber universal relevant"
+    title:"Zeitdruck in der Häuslichen Pflege: Wie Pflegekräfte Qualität auf Kosten ihrer Freizeit sichern",
+    sum:"Ethnographische Studie zur Alltagspraxis von Pflegekräften in der dänischen Häuslichen Versorgung unter New-Public-Management-Bedingungen mit strikten Zeitvorgaben.",
+    result:"Pflegekräfte reorganisierten Aufgaben und Zeitverteilungen selbstständig, um Patientenbedürfnisse und professionelle Standards zu erfüllen – ein Muster aus ‚Jonglieren, Tauschen und Umgestalten von Zeit', das auf persönliche Kosten ging: unbezahlte Stunden und eigene Ressourcen. Damit erreichen NPM-Systeme oft das Gegenteil ihrer Absicht: variable Versorgungsqualität statt standardisierter Care.",
+    transfer:"Dänemark, vergleichbares Versicherungssystem, ähnliche Steuerungslogik wie deutsche Heime"
+  },
+  {
+    journal:"Int Nurs Rev", year:"2026", pmid:"43168216",
+    author:"Koroglu Kaba N et al.", pubdate:"Dez. 2026",
+    added:"11.12.2026",
+    title:"Verborgene Last der Pflegeleitung: Was Stationsleitungen täglich bewältigen",
+    sum:"Qualitative Photovoice-Studie mit 15 Pflegeleiterinnen in der Türkei zu Herausforderungen, Bewältigungsstrategien und professionellen Lösungsvorschlägen.",
+    result:"Fünf Themen: begrenzte Sichtbarkeit der zentralen Rolle; hohe Komplexität mit Druck, Unsicherheit und Verantwortung; Koordination als relationale Arbeit; erhebliche emotionale Belastung durch Unterstützung von Familien; symbolische Bedeutung zwischen Tod und Leben. Pflegeleiter erleben intensive, fachlich-ethische Anforderungen bei unzureichender Organisationsunterstützung.",
+    transfer:"Türkei - Befunde zu Rollen, Belastung und Organisationsgrenzen sind typisch für Systeme mit Ressourcenmangel"
+  },
+  {
+    journal:"Front Public Health", year:"2026", pmid:"43168664",
+    author:"Duan S et al.", pubdate:"26.11.2026",
+    added:"11.12.2026",
+    title:"Welche Bewegung hält Heimbewohner fit: Kombination und Dosis wirken stärker",
+    sum:"Systematische Übersicht und Netzwerk-Metaanalyse von 24 Studien zu Bewegungsprogrammen für Balance-Verbesserung bei älteren Bewohnern in Langzeitpflegeeinrichtungen.",
+    result:"Kombinierte Bewegungstraining bei etwa 710 MET-min/Woche zeigte die beste Wirkung auf Balancefunktion (MD=4,72, 95%-KI 3,23–6,2). Allgemein zeigte sich eine dosisabhängige Beziehung mit Bestwert bei etwa 900 MET-min/Woche. Alter, Geschlecht, BMI und Interventionsdauer zeigten keine signifikanten Moderatoreffekte.",
+    transfer:"Internationale Studien, Effekte körperlicher Aktivität unabhängig von Versicherungssystem, auf deutsche Heime übertragbar"
+  },
+  {
+    journal:"Front Neurol", year:"2026", pmid:"43168590",
+    author:"Abdullahi A et al.", pubdate:"26.11.2026",
+    added:"11.12.2026",
+    title:"Häusliches Training für Parkinson-Patienten: Effekte auf Alltag, Motorik und Sturzrisiko",
+    sum:"Metaanalyse von 25 Studien zu Effektivität häuslicher Bewegungsprogramme mit oder ohne Virtual Reality/Telerehabilitation bei Parkinson-Patienten.",
+    result:"Experimentalgruppe zeigte signifikante Verbesserungen bei ADL (SMD=–0,78, p=0,003), Lebensqualität (SMD=–0,29, p=0,003), Motorik (MD=–1,89, p&lt;0,00001), Balance-Sicherheit (MD=23,29, p&lt;0,00001), Sturzraten (MD=0,64, p=0,008) und Sturzangst (MD=–3,04, p&lt;0,00001). Häusliches Training ist eine praktikable Alternative zu klinischem Training.",
+    transfer:"Internationale Studien, Versorgungsergebnis unabhängig von Finanzierungssystem"
   },
 ];
 // === STUDIES-BLOCK-ENDE ===
@@ -2542,7 +2524,7 @@ const ZUL_DIGA = 0;
 
 // Beitraege aus dem MVF-Archiv zum Thema — taeglich von scripts/newsfeed.py
 // === NEWS-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const NEWS_STAND = "13.12.2026";
+const NEWS_STAND = "14.12.2026";
 const NEWS = [
   {titel:"Parkinson-Pflege zuhause: 82 Prozent der Angehörigen überfordert", datum:"2026-12-10", url:"https://www.monitor-versorgungsforschung.de/news/parkinson-pflege-zuhause-82-prozent-der-angehoerigen-ueberfordert/"},
   {titel:"Pflegereform: Übergangsfristen und weniger Leistungsbeschränkungen sind ein gutes Signal für Pflegebedürftige – Finanzierung weiterhin nicht gesichert", datum:"2026-12-07", url:"https://www.monitor-versorgungsforschung.de/news/pflegereform-uebergangsfristen-und-weniger-leistungsbeschraenkungen-sind-ein-gutes-signal-fuer-pflegebeduerftige-finanzierung-weiterhin-nicht-gesichert/"},
