@@ -1,5 +1,96 @@
 [
  {
+  "pmid": "43199914",
+  "journal": "BMC Geriatr",
+  "year": "2026",
+  "author": "Vincenzi M et al.",
+  "pubdate": "14.09.2026",
+  "added": "16.12.2026",
+  "doi": "10.1186/s12877-026-08211-1",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Italien, vergleichbares Pflegeversicherungssystem; Aussagen zur psychosozialen Unterstützung übertragbar.",
+  "title": "Gruppeninterventionen senken Belastung bei pflegenden Angehörigen von Demenzkranken",
+  "sum": "Italienische Studie vergleicht psychologische Einzelinterventionen, Gruppeninterventionen und Kontrolle bei 48 Angehörigen von Menschen mit neurokognitiven Störungen über 6 Monate.",
+  "result": "Nur in der Gruppenintervention sanken Belastung und Stress signifikant; die Kontrollgruppe ohne Intervention zeigte Verschlechterung. Einzelinterventionen zeigten keine signifikanten Verbesserungen. Gruppenarbeit erwies sich als wirksam.",
+  "aufgenommen": "2026-12-19"
+ },
+ {
+  "pmid": "43199109",
+  "journal": "BMJ Open",
+  "year": "2026",
+  "author": "Dahanayake Yapa T et al.",
+  "pubdate": "16.12.2026",
+  "added": "16.12.2026",
+  "doi": "10.1136/bmjopen-2026-120785",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Vereinigtes Königreich, NHS-System; Personalplanungsmethodik auf Deutschland übertragbar.",
+  "title": "Personalbemessung nach durchschnittlicher Komplexität führt zu Unterversorgung in britischen Intensivstationen",
+  "sum": "Simulation britischer Intensivstationen vergleicht drei Personalplanungsmodelle anhand von Patientenverlaufsdaten aus 12 Häusern und berechnet Schichten mit Personalunterbesetzung.",
+  "result": "Durchschnittliche Akuität: 14,8 % der Schichten unterbesetzt (SD 10,7 %); nur-Level-2-Planung: 44,2 % (SD 14,4 %); nur-Level-3-Planung: 0 % unterbesetzt (Toleranz 0 %). Hochkomplexitätsplanung vermied Unterbesetzung, brauchte aber mehr Kapazität.",
+  "aufgenommen": "2026-12-19"
+ },
+ {
+  "pmid": "43199092",
+  "journal": "BMJ Open",
+  "year": "2026",
+  "author": "Ejebu OZ et al.",
+  "pubdate": "16.12.2026",
+  "added": "16.12.2026",
+  "doi": "10.1136/bmjopen-2026-128368",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Vereinigtes Königreich, NHS; Erkenntnisse zu Fachkräfteverbleib in Pflegeberufen international relevant.",
+  "title": "Was bringt Pflegekräfte zurück: Gehalt, Arbeitsbeziehungen und Anerkennung sind entscheidend",
+  "sum": "Diskrete Wahlexperimente mit 480 ausgeschiedenen britischen Pflegekräften ab 45 Jahren erheben Faktoren, die Rückkehr ins NHS-Pflegeberufregister anreizen würden.",
+  "result": "Gehalt war einflussreichster Faktor (relative Wichtigkeit 38,3 %, Wahrscheinlichkeit Rückkehr 78,7 %); danach unterstützende Kollegialität, Personalausstattung, Anerkennung und achtsame Führungskultur (je über 30 % Wahrscheinlichkeit). Finanzielle und organisationale Faktoren wirken zusammen.",
+  "aufgenommen": "2026-12-19"
+ },
+ {
+  "pmid": "43194009",
+  "journal": "BMC Palliat Care",
+  "year": "2026",
+  "author": "Pacifico P et al.",
+  "pubdate": "30.09.2026",
+  "added": "15.12.2026",
+  "doi": "10.1186/s12904-026-02354-z",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Italien, öffentliche Palliativdienste; Versorgungsgerechtigkeit bei Langzeitpflege übertragbar.",
+  "title": "Fragilität der Angehörigen und Beziehungskonflikte verzögern Zugang zur Heimpalliation",
+  "sum": "Italienische Kohortenstudie mit 3143 sterbenden Patienten untersuchte Zusammenhang zwischen Merkmalen der Angehörigensituation, Sterbeort und Zeitpunkt der Palliativzuweisung.",
+  "result": "Fragilität der Bezugsperson: OR 1,61 (p < 0,001) für Hospizsterblichkeit; familiäre Beziehungskomplexität: OR 1,58 (p = 0,001). Spät-Zuweisung (≤14 Tage vor Tod) mit Angehörigenbelastung (OR 1,24, p = 0,028) und Entscheidungsschwierigkeiten (OR 1,37, p = 0,004) assoziiert. Soziale und familiäre Faktoren beeinflussen Zugang.",
+  "aufgenommen": "2026-12-19"
+ },
+ {
+  "pmid": "43188985",
+  "journal": "Int Nurs Rev",
+  "year": "2026",
+  "author": "Soufflard E et al.",
+  "pubdate": "Dez. 2026",
+  "added": "15.12.2026",
+  "doi": "10.1111/inr.70289",
+  "pubtype": [
+   "Journal Article",
+   "Comparative Study"
+  ],
+  "errata": [],
+  "transfer": "Frankreich, vergleichbare EHPAD-Strukturen; Advanced-Practice-Rolle ist in Deutschland rechtlich anders definiert.",
+  "title": "Advanced Practice Nurses erleichtern Heimeintritt durch Vorbereitung und Kontinuität – wenn lokal gut umgesetzt",
+  "sum": "Französische qualitative Vergleichsstudie mit 11 Bewohnern und 10 Fachpersonen in 4 Heimen (2 mit, 2 ohne Advanced Practice Nurse) zu Erlebnis und Rolle der APN beim Einzug.",
+  "result": "Advanced Practice Nurse-Mechanismen: geriatrische Expertise, Koordination, Verfügbarkeit und klinische Vorabklärung. Vorbereitung und Familienunterstützung erleichterten Anpassung; Personalfluktuation und fehlende Personalisierung behinderten sie. APN-Präsenz allein führte nicht zu besserer Adaption – implementierungsbedingungen entscheidend.",
+  "aufgenommen": "2026-12-19"
+ },
+ {
   "pmid": "43181841",
   "journal": "Antimicrob Resist Infect Control",
   "year": "2026",
