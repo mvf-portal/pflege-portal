@@ -2453,9 +2453,19 @@ const DB = [
 
 // Momentaufnahme neuester Studien (PubMed, nach Datum sortiert) — deutsche Zusammenfassungen
 // === STUDIES-BLOCK-START (taeglich 06:00 Uhr von GitHub Actions ersetzt) ===
-const SNAP_DATE = "21. Dez. 2026, 05:01 Uhr";
+const SNAP_DATE = "21. Dez. 2026, 05:22 Uhr";
 const SNAP_STATUS = "neu";
 const STUDIES = [
+  {
+    journal:"BMC Geriatr", year:"2026", pmid:"43193929",
+    author:"Belfiori M et al.", pubdate:"23.09.2026",
+    added:"15.12.2026", doi:"10.1186/s12877-026-08310-z",
+    pubtype:["Journal Article"], errata:[],
+    title:"Zugang zu Hospital-at-Home: Sozioökonomische Ungleichheiten bei älteren Menschen in Spanien",
+    sum:"Retrospektive Kohortenstudie mit 2.018 älteren Patienten (≥65 Jahre) in Barcelona, die zwischen 2018 und 2023 zu Hospital-at-Home (HaH) oder Bett-basierter Übergangspflege (BBU) zugewiesen wurden; Analyse von Unterschieden bei Zugang zum Modell nach Sozioökonomie.",
+    result:"HaH-Patienten waren jünger, weniger morbid und sozioökonomisch vorteilhafter als BBU-Patienten. Nach Adjustierung war höheres Einkommen mit erhöhter Wahrscheinlichkeit für HaH-Aufnahme verbunden (OR 1,68; 95 % KI 1,45–1,96). Regionale Faktoren erklärten etwa 20 % der Variabilität bei HaH-Zuweisungen. Zugang zu HaH ist unabhängig von demografischen und klinischen Faktoren an Sozioökonomie gekoppelt.",
+    transfer:"Spanien, Daten aus versichertem System; Frage der Chancengerechtigkeit bei Versorgungsmodellen übertragbar."
+  },
   {
     journal:"Int Nurs Rev", year:"2026", pmid:"43189045",
     author:"Simkhada B et al.", pubdate:"Dez. 2026",
@@ -2477,29 +2487,39 @@ const STUDIES = [
     transfer:"Schweiz, deutschsprachig-europäisches System; Personalausfallmanagement relevant für Personalplanung."
   },
   {
-    journal:"BMC Geriatr", year:"2026", pmid:"43193929",
-    author:"Belfiori M et al.", pubdate:"23.09.2026",
-    added:"15.12.2026", doi:"10.1186/s12877-026-08310-z",
+    journal:"Dimens Crit Care Nurs", year:"2026", pmid:"43084735",
+    author:"Giusti GD et al.", pubdate:"25.11.2026",
+    added:"25.11.2026", doi:"10.1097/DCC.0000000000000809",
     pubtype:["Journal Article"], errata:[],
-    title:"Zugang zu Hospital-at-Home: Sozioökonomische Ungleichheiten bei älteren Menschen in Spanien",
-    sum:"Retrospektive Kohortenstudie mit 2.018 älteren Patienten (≥65 Jahre) in Barcelona, die zwischen 2018 und 2023 zu Hospital-at-Home (HaH) oder Bett-basierter Übergangspflege (BBU) zugewiesen wurden; Analyse von Unterschieden bei Zugang zum Modell nach Sozioökonomie.",
-    result:"HaH-Patienten waren jünger, weniger morbid und sozioökonomisch vorteilhafter als BBU-Patienten. Nach Adjustierung war höheres Einkommen mit erhöhter Wahrscheinlichkeit für HaH-Aufnahme verbunden (OR 1,68; 95 % KI 1,45–1,96). Regionale Faktoren erklärten etwa 20 % der Variabilität bei HaH-Zuweisungen. Zugang zu HaH ist unabhängig von demografischen und klinischen Faktoren an Sozioökonomie gekoppelt.",
-    transfer:"Spanien, Daten aus versichertem System; Frage der Chancengerechtigkeit bei Versorgungsmodellen übertragbar."
+    title:"Pflegende in der Transplantationskoordination: belastende Komplexität und emotionale Anforderungen",
+    sum:"Phänomenologische Studie in Italien (n=8 Pflegende in der Transplantationskoordination) zu deren Erfahrungen bei der Betreuung von Spenderfamilien und Abstimmung im Transplantationsteam.",
+    result:"Fünf Hauptthemen: (1) begrenzte Sichtbarkeit einer zentralen Rolle, (2) hohe Komplexität mit Dringlichkeit, Unsicherheit und Verantwortung, (3) Koordination als Beziehungsarbeit im Netzwerk, (4) erhebliche emotionale Belastung beim Unterstützen von Spenderfamilien, (5) symbolische Bedeutung zwischen Tod und Lebensmöglichkeit. Teilnehmende beschrieben intensive berufliche Erfahrungen mit kontinuierlicher Balance zwischen technischen, beziehungsbezogenen und ethischen Dimensionen.",
+    transfer:"Italien, europäischer Kontext; Erkenntnisse zur emotionalen Belastung übernehmbar"
+  },
+  {
+    journal:"Rech Soins Infirm", year:"2026", pmid:"43206155",
+    author:"Rouault M et al.", pubdate:"2026",
+    added:"17.12.2026", doi:"10.3917/rsi.165.0051",
+    pubtype:["English Abstract", "Journal Article"], errata:[],
+    title:"Advanced Practice Nurses und Umweltgesundheit: Rollen, Barrieren und Entwicklungsbedarf in Frankreich",
+    sum:"Qualitative Studie in Frankreich (n=15 Advanced Practice Nurses) zu deren Wahrnehmungen von Umweltgesundheit und Barrieren für Integration in die klinische Praxis mittels Einzelinterviews und Fokusgruppen.",
+    result:"Vier Themen: (1) unterschiedliche Wahrnehmungen von Umweltgesundheit, (2) Pivot-Rolle bei Patienteneducation und Prävention, (3) strukturelle Barrieren und unklare Rollenerwartungen, (4) Engagement für Veränderungen. Advanced Practice Nurses sind strategisch positioniert zur Integration umweltbezogener Themen, doch Engagement wird durch Mangel an Ausbildung und klinischen Werkzeugen behindert.",
+    transfer:"Frankreich, europäischer Kontext; Frage nach Advanced Practice Nurses in Deutschland relevant"
   },
 ];
 // === STUDIES-BLOCK-ENDE ===
 
 // Offene Foerderausschreibungen zum Thema — taeglich von scripts/radar_hinweis.py
 // === RADAR-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const RADAR_STAND = "17.12.2026";
+const RADAR_STAND = "21.12.2026";
 const RADAR_URL = "https://wissen.m-vf.de/ausschreibungen.html#pflege";
 const RADAR_EIGENES = 3;
 const RADAR_ZUHAUSE = false;
-const RADAR_FRISTEN = [["2026-12-31"], ["2027-01-20"], ["2027-01-07"], [], [], [], [], ["2027-01-14"], ["2027-01-08"], [], [], ["2027-01-07", "2027-01-26", "2027-01-26", "2027-05-07"], ["2027-01-07", "2027-01-07", "2027-01-07", "2027-01-11", "2027-01-25", "2027-01-25", "2027-01-29", "2027-01-07"], ["2027-01-14", "2027-02-03", "2027-02-03"], ["2027-01-27", "2027-03-10"], [], [], ["2027-01-11", "2027-01-08", "2027-01-08", "2027-01-08", "2027-01-07", "2027-01-07"], [], ["2027-01-20", "2027-01-11", "2027-01-08", "2027-01-08", "2027-01-08", "2027-02-26"]];
+const RADAR_FRISTEN = [["2026-12-31"], ["2027-01-20"], ["2027-01-07", "2027-02-11"], [], [], [], [], ["2027-01-14"], ["2027-01-08"], [], [], ["2027-01-07", "2027-01-26", "2027-01-26"], ["2027-01-11", "2027-01-07", "2027-01-07", "2027-01-07", "2027-01-25", "2027-01-25", "2027-01-29", "2027-01-11"], ["2027-01-14", "2027-03-10"], ["2027-01-27", "2027-03-10"], [], [], ["2027-01-11", "2027-01-08", "2027-01-08", "2027-01-08", "2027-01-07"], ["2027-02-19"], ["2027-01-20", "2027-01-11", "2027-01-08", "2027-01-08", "2027-02-10", "2027-03-05", "2027-02-26", "2027-01-08"]];
 // === RADAR-BLOCK-ENDE ===
 
 // === ZULASSUNG-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const ZUL_STAND = "20.12.2026";
+const ZUL_STAND = "21.12.2026";
 const ZUL_EIGENE = 0;
 const ZUL_GUTACHTEN = 0;
 const ZUL_ZULASSUNG = 0;
