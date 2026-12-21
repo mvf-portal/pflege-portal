@@ -1,5 +1,60 @@
 [
  {
+  "pmid": "43193929",
+  "journal": "BMC Geriatr",
+  "year": "2026",
+  "author": "Belfiori M et al.",
+  "pubdate": "23.09.2026",
+  "added": "15.12.2026",
+  "doi": "10.1186/s12877-026-08310-z",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Spanien, Daten aus versichertem System; Frage der Chancengerechtigkeit bei Versorgungsmodellen übertragbar.",
+  "title": "Zugang zu Hospital-at-Home: Sozioökonomische Ungleichheiten bei älteren Menschen in Spanien",
+  "sum": "Retrospektive Kohortenstudie mit 2.018 älteren Patienten (≥65 Jahre) in Barcelona, die zwischen 2018 und 2023 zu Hospital-at-Home (HaH) oder Bett-basierter Übergangspflege (BBU) zugewiesen wurden; Analyse von Unterschieden bei Zugang zum Modell nach Sozioökonomie.",
+  "result": "HaH-Patienten waren jünger, weniger morbid und sozioökonomisch vorteilhafter als BBU-Patienten. Nach Adjustierung war höheres Einkommen mit erhöhter Wahrscheinlichkeit für HaH-Aufnahme verbunden (OR 1,68; 95 % KI 1,45–1,96). Regionale Faktoren erklärten etwa 20 % der Variabilität bei HaH-Zuweisungen. Zugang zu HaH ist unabhängig von demografischen und klinischen Faktoren an Sozioökonomie gekoppelt.",
+  "aufgenommen": "2026-12-21"
+ },
+ {
+  "pmid": "43189045",
+  "journal": "Int Nurs Rev",
+  "year": "2026",
+  "author": "Simkhada B et al.",
+  "pubdate": "Dez. 2026",
+  "added": "15.12.2026",
+  "doi": "10.1111/inr.70290",
+  "pubtype": [
+   "Journal Article",
+   "Review"
+  ],
+  "errata": [],
+  "transfer": "Großbritannien/NHS, aber Erkenntnisse zu Integrationshindernissen und Kostenfaktoren für Fachkräftegewinnung relevant.",
+  "title": "Ausländisch ausgebildete Pflegekräfte in Großbritannien: Politiken und Effekte auf Einstellung und Verbleib",
+  "sum": "Rapide Policy-Analyse von englischsprachigen Regierungsdokumenten und Richtlinien 2000–2025 zu Einstellung und Verbleib international ausgebildeter Pflegekräfte (IEN) im britischen NHS; Analyse von NMC-Registrierung, UKVI-Visaregelungen und NHS-Personalplanung mittels READ-Ansatz (32 graue Literaturquellen).",
+  "result": "Politikänderung korrelierte eng mit Registrierungsmustern. IEN-Registrierungen stiegen 18 % März 2023–März 2024, fielen aber 30,2 % 2025 nach Änderungen am Health and Care Worker Visa. Einarbeitung und Sprachunterstützung prägten Integration; Visa- und Ansiedlungskosten blieben mit Abgangsrisiko verknüpft. Mangelnde Abstimmung zwischen Regulierungs-, Einwanderungs- und Personalplanungspolitiken.",
+  "aufgenommen": "2026-12-21"
+ },
+ {
+  "pmid": "43188174",
+  "journal": "BMC Health Serv Res",
+  "year": "2026",
+  "author": "Widmer IN et al.",
+  "pubdate": "24.09.2026",
+  "added": "14.12.2026",
+  "doi": "10.1186/s12913-026-15596-7",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Schweiz, deutschsprachig-europäisches System; Personalausfallmanagement relevant für Personalplanung.",
+  "title": "Hebammenpersonalkapazität in der Geburtshilfe: Fehlzeiten und Vakanzquoten in der Schweiz",
+  "sum": "Landesweite Querschnittsbefragung von 100 Geburtseinrichtungen (Rücklaufquote 89 %) in der Schweiz 2025 zu Personalausstattung, Fehlzeiten und Vakanzen in Vollzeitäquivalenten (VZÄ).",
+  "result": "Fehlzeitenquote (9,1 %) übertraf Vakanzquote (2,4 %) erheblich. 69 % der Einrichtungen berichteten Fehlzeiten, 29 % Vakanzquoten. Vakanzquoten waren höher in französisch-, italienisch- und rätoromanischsprachigen Regionen (RR 2,23; 95 % CrI 1,39–3,66) sowie in ländlichen/mittleren Gebieten gegenüber städtischen (RR 1,94; 95 % CrI 1,10–3,44). Jedes zusätzliche Jahresgeburten führten zu höheren Fehlzeiten (RR 1,03 pro 100 Geburten).",
+  "aufgenommen": "2026-12-21"
+ },
+ {
   "pmid": "43202457",
   "journal": "Nurs Open",
   "year": "2026",
