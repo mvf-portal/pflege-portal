@@ -1,5 +1,115 @@
 [
  {
+  "pmid": "43225224",
+  "journal": "Front Public Health",
+  "year": "2026",
+  "author": "Zhang Y et al.",
+  "pubdate": "07.12.2026",
+  "added": "22.12.2026",
+  "doi": "10.3389/fpubh.2026.1986696",
+  "pubtype": [
+   "Journal Article",
+   "Systematic Review"
+  ],
+  "errata": [],
+  "transfer": "11 englischsprachige Studien, international; Befunde zur ethischen Problematik nicht länder-spezifisch",
+  "title": "Ethische Dilemmata pflegender Angehöriger bei KI-gestützter Demenzversorgung: Meta-Synthese",
+  "sum": "Qualitative Meta-Synthese von 11 internationalen Studien zu Erfahrungen pflegender Angehöriger mit KI und digitalen Technologien in der Demenzversorgung; Rahmen der technologischen Vermittlung.",
+  "result": "KI/digitale Technologien reduzierten Pflegebelastung, schufen aber ethische Spannungen: Sorgen um Datenschutz, Verantwortungszuschreibung und Authentizität der Versorgung. Pflegende Angehörige passten sich durch passive Akzeptanz oder aktives Lernen an, beschrieben aber strukturelle Einschränkungen (isolierte Entscheidungen, unzureichende institutionelle Unterstützung). Technologische Vermittlung wirkt auf instrumenteller, relationaler und Subjektivitätsebene.",
+  "aufgenommen": "2026-12-23"
+ },
+ {
+  "pmid": "43224514",
+  "journal": "BMC Res Notes",
+  "year": "2026",
+  "author": "Fukata Y et al.",
+  "pubdate": "01.10.2026",
+  "added": "21.12.2026",
+  "doi": "10.1186/s13104-026-08036-6",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Japan; Versicherungssystem und Strukturen vergleichbar mit deutschsprachigen Ländern",
+  "title": "Advance-Care-Planning-Umsetzung und Sterblichkeit zu Hause: Analyse von Pflegediensten",
+  "sum": "Sekundäranalyse einer japanischen Bundeserhebung mit 369 Pflegediensten; Vergleich von Diensten mit Sterbefällen zu Hause vs. Klinik; Advance Care Planning über zehn Self-Assessment-Items erfasst.",
+  "result": "Höhere ACP-Gesamtscores waren signifikant mit Diensten assoziiert, wo zu Hause mehr starben als in der Klinik (aOR 1,08; 95%-KI 1,03–1,13; p < 0,01). Sechs ACP-Praktiken traten signifikant häufiger auf: Verständnis von Werten/Lebenszielen, Behandlungswünsche erkunden, ärztliche Erklärung, Diskussionen mit Angehörigen und Team, Dokumentation, wiederholte Gespräche zu Wunschveränderungen.",
+  "aufgenommen": "2026-12-23"
+ },
+ {
+  "pmid": "43224357",
+  "journal": "BMC Palliat Care",
+  "year": "2026",
+  "author": "Auramo P et al.",
+  "pubdate": "01.10.2026",
+  "added": "21.12.2026",
+  "doi": "10.1186/s12904-026-02357-w",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Finnland, vergleichbar steuerfinanziert wie skandinavische Länder; qualitative Befunde zur Unterstützungslücke übertragbar",
+  "title": "Belastung pflegender Angehöriger bei häuslicher Palliativversorgung von Krebspatienten",
+  "sum": "Qualitative Studie mit 19 pflegenden Angehörigen in Finnland, die zu Hause Sterbende mit Krebs betreut hatten; drei bis zwölf Monate nach Tod befragt.",
+  "result": "Pflegende Angehörige übernahmen primär Symptomkontrolle, Medikamentengabe und alltägliche Pflege bei hoher physischer, emotionaler und finanzieller Belastung. Trotz entwickelter Kompetenz und Anpassungsfähigkeit berichteten sie von Mangel an zeitnaher professioneller Anleitung und psychosozialer Unterstützung. Das Fehlen von Unterstützung gefährdet die Qualität der häuslichen Palliativversorgung.",
+  "aufgenommen": "2026-12-23"
+ },
+ {
+  "pmid": "43224302",
+  "journal": "BMC Public Health",
+  "year": "2026",
+  "author": "Wieczorek Ł et al.",
+  "pubdate": "02.10.2026",
+  "added": "21.12.2026",
+  "doi": "10.1186/s12889-026-29621-1",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Polen, Mitteleuropa mit ähnlichen Versorgungsstrukturen wie deutschsprachige Länder",
+  "title": "Psychoedukationale Intervention bei pflegenden Angehörigen von Demenzpatienten: Effekt auf depressive Symptome",
+  "sum": "Kontrollierte Pilotstudie in Polen mit 103 älteren Angehörigen (Intervention n=44, Kontrolle n=59), die elf Wochen Psychoedukation und Bewältigungstraining erhielten; Follow-up nach drei Monaten.",
+  "result": "Geriatric Depression Scale (GDS) zeigte signifikante Reduktion in der Interventionsgruppe (β = -1,06; 95%-KI -2,11 bis -0,01; p = 0,048). Patient Health Questionnaire-9 bestätigte Effekt nicht. Keine signifikanten Verbesserungen bei Suizidalität, Pflegebelastung oder Wissen. Höhere Zufriedenheit mit Unterstützungsqualität korrelierte mit Symptomreduktion.",
+  "aufgenommen": "2026-12-23"
+ },
+ {
+  "pmid": "43224206",
+  "journal": "BMC Geriatr",
+  "year": "2026",
+  "author": "Kim SY et al.",
+  "pubdate": "06.10.2026",
+  "added": "21.12.2026",
+  "doi": "10.1186/s12877-026-08403-9",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Südkorea; qualitative Befunde zu Empowerment-Komponenten international vergleichbar",
+  "title": "Empowerment-Dimensionen bei pflegenden Angehörigen von Demenzpatienten: qualitative Befunde",
+  "sum": "Qualitative Studie mit Fokusgruppen in Südkorea: 14 pflegende Angehörige und 5 Demenz-Fachleute beschrieben ihre Erfahrungen und Unterstützungsbedarfe.",
+  "result": "Sieben Hauptthemen identifiziert: Neuinterpretation der Pflegesituation, Wissenserwerb aus Erfahrung, Zufriedenheit mit Pflegeeinsatz, Balance zwischen Selbstversorgung und Familiencare, Ressourcennutzung, Reflexion von Pflegeerfahrung, neue Rollen und Beziehungen. Empowerment ist mehrdimensional: kognitiv (Perspektivwechsel), emotional (Stabilität), verhaltensbezogen (Selbstversorgung mit Familiencare balancieren) und relational (neue Rollen).",
+  "aufgenommen": "2026-12-23"
+ },
+ {
+  "pmid": "43217758",
+  "journal": "Orv Hetil",
+  "year": "2026",
+  "author": "Leleszi-Tróbert AM et al.",
+  "pubdate": "20.12.2026",
+  "added": "20.12.2026",
+  "doi": "10.1556/650.2026.33738",
+  "pubtype": [
+   "English Abstract",
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Ungarn, europäisches Validierungsinstrument; COPE Index ist in mehreren europäischen Ländern etabliert",
+  "title": "COPE-Index zur Erfassung der Belastung pflegender Angehöriger: Validierung der ungarischen Version",
+  "sum": "Validierungsstudie des 15-Item COPE Index (Carers of Older People in Europe) in Ungarn mit Daten aus drei Online-Erhebungen (2018, 2020, 2022); insgesamt n > 100 pro Jahr.",
+  "result": "Faktorenanalysen und Reliabilitätstests bestätigten die drei Dimensionen des Original-Instruments: negative Auswirkungen der Pflege, positive Werte und Unterstützungsqualität (Cronbachs α adäquat). Modifizierte Subscales zeigten minimal höhere Zuverlässigkeit. Instrument ist reliabel für Forschung und Praxis. Keine relevanten Unterschiede in Itemzuordnung zwischen Versionen.",
+  "aufgenommen": "2026-12-23"
+ },
+ {
   "pmid": "43218508",
   "journal": "BMC Health Serv Res",
   "year": "2026",
