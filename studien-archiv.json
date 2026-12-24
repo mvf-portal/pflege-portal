@@ -1,5 +1,115 @@
 [
  {
+  "pmid": "43230926",
+  "journal": "Nurs Open",
+  "year": "2026",
+  "author": "Ayoub AY et al.",
+  "pubdate": "Dez. 2026",
+  "added": "23.12.2026",
+  "doi": "10.1002/nop2.71097",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "VAE, Strukturen unterschiedlich; konzeptionell zu Pflegepersonalmanagement übertragbar",
+  "title": "Arbeitsengagement von Pflegekraftmitarbeitenden im Case Management: persönliche, organisationale und kontextuelle Faktoren",
+  "sum": "Qualitative Studie mit 20 Nurse Case Managern zu Faktoren, die ihr Arbeitsengagement in Abu-Dhabi-Krankenhäusern stärken oder schwächen.",
+  "result": "Acht Themen identifiziert: professionelle Bedeutung, Kompetenzentwicklung, Wohlbefinden, Rollenklarheit, Arbeitsbelastung, Entlasskoordination, Teamunterstützung, kulturelle/sprachliche Faktoren. Rollenklarheit, Teamarbeit und Unterstützung begünstigten Engagement; Arbeitsbelastung und Koordinationshürden schwächten es.",
+  "aufgenommen": "2026-12-24"
+ },
+ {
+  "pmid": "43230790",
+  "journal": "Nurs Open",
+  "year": "2026",
+  "author": "Alshammari B et al.",
+  "pubdate": "Dez. 2026",
+  "added": "23.12.2026",
+  "doi": "10.1002/nop2.71118",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Saudi-Arabien; Befund zur Arbeitskultur konzeptuell relevant, Zahlenübertragung begrenzt",
+  "title": "Mobbing auf Intensivstationen: Zusammenhang zu Arbeitsengagement und Belastung",
+  "sum": "Querschnittsstudie mit 268 Intensivpflegekräften in Saudi-Arabien zum Zusammenhang zwischen Mobbing und Arbeitsengagement.",
+  "result": "Schwache negative bivariate Assoziation zwischen Mobbing und Engagement (r signifikant). Im adjustierten Regressionsmodell aber nicht signifikant – Mobbing war kein unabhängiger Prädiktor. Unterschiede nach persönlichen und beruflichen Merkmalen beobachtet.",
+  "aufgenommen": "2026-12-24"
+ },
+ {
+  "pmid": "43229524",
+  "journal": "J Nurs Manag",
+  "year": "2026",
+  "author": "Lee TW et al.",
+  "pubdate": "2026",
+  "added": "23.12.2026",
+  "doi": "10.1155/jonm/3220499",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Südkorea, Pflegepersonalmanagement strukturvergleichbar; Erkenntnisse für gezielte Bindungsmaßnahmen übertragbar",
+  "title": "Verbleib im Beruf oder in der Organisation: unterschiedliche Vorhersagefaktoren für frühe Karrierephasen",
+  "sum": "Querschnittsstudie mit 1599 Pflegekräften (12–60 Monate Erfahrung) in südkoreanischen Krankenhäusern zu Prädiktoren für Verbleib in der aktuellenFunktion vs. im Pflegeberuf.",
+  "result": "Organisatorischer Verbleib stark durch Job Embeddedness vorhersagt; beruflicher Verbleib durch Jobzufriedenheit (stärkster Prädiktor) und professionelles Selbstkonzept. Subjektive Karriereerfolg verband beide Dimensionen. Differenzierte Vorhersagemuster je nach Retentionsziel.",
+  "aufgenommen": "2026-12-24"
+ },
+ {
+  "pmid": "43229150",
+  "journal": "BMC Health Serv Res",
+  "year": "2026",
+  "author": "Liang X et al.",
+  "pubdate": "01.10.2026",
+  "added": "22.12.2026",
+  "doi": "10.1186/s12913-026-15672-y",
+  "pubtype": [
+   "Journal Article",
+   "Multicenter Study"
+  ],
+  "errata": [],
+  "transfer": "China, strukturvergleichbar; Erkenntnisse zur Implementierung von Versorgungsstandards übertragbar",
+  "title": "Wissen-Praxis-Lücke bei ERAS-Versorgung in urologischer Pflege",
+  "sum": "Querschnittsstudie mit 106 urologischen Pflegekräften zum Vergleich von ERAS-Wissenserwerb und praktischer Umsetzung bei BPH-Patienten.",
+  "result": "Praxisquote (71,8%) übertraf Wissensquote (68,7%); größte Lücke bei perioperativem Temperaturmanagement (+13,4 Punkte). Krankenhausprofil (B=9,02), Wissenserwerb (B=1,63) und Umsetzungskompetenz (B=10,38) unabhängig assoziiert; formales Training nicht signifikant.",
+  "aufgenommen": "2026-12-24"
+ },
+ {
+  "pmid": "43229106",
+  "journal": "BMC Med Educ",
+  "year": "2026",
+  "author": "Jensen CB et al.",
+  "pubdate": "02.10.2026",
+  "added": "22.12.2026",
+  "doi": "10.1186/s12909-026-10498-y",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Norwegen, vergleichbares Ausbildungssystem; übertragbar auf deutschsprachigen Raum",
+  "title": "Patientenbeteiligung in der Pflegeausbildung: Hürden und Chancen in Norwegen",
+  "sum": "Qualitative Studie mit 15 Teilnehmenden (Lehrende, Studierende, Patienten/Angehörige) zu Barrieren und Enabler für systematische Patientenbeteiligung in der norwegischen Pflegeausbildung.",
+  "result": "Drei Haupthemmnisse identifiziert: (1) Hierarchie, die Patientenerfahrung weniger wertet; (2) fehlende formale Anforderungen und Strukturen; (3) unzureichende Schulung von Patienten und Lehrenden. Strukturelle Veränderungen, formale Vorgaben und Kompetenzentwicklung notwendig.",
+  "aufgenommen": "2026-12-24"
+ },
+ {
+  "pmid": "43181863",
+  "journal": "Health Qual Life Outcomes",
+  "year": "2026",
+  "author": "Lebar L et al.",
+  "pubdate": "22.09.2026",
+  "added": "13.12.2026",
+  "doi": "10.1186/s12955-026-02637-2",
+  "pubtype": [
+   "Journal Article",
+   "Validation Study"
+  ],
+  "errata": [],
+  "transfer": "Slowenien, vergleichbare Langzeitpflegestruktur; Instrumente zur Ergebnismessung relevant",
+  "title": "Messungsgüte eines Wohlbefindens-Instruments bei Pflegebedürftigen und pflegenden Angehörigen",
+  "sum": "Qualitative Validierungsstudie mit 27 Teilnehmenden (14 Pflegebedürftige, 13 pflegende Angehörige) zur Verständlichkeit und Relevanz der slovenischen EQ-HWB-9 Version.",
+  "result": "Instrument als relevant und akzeptabel bewertet. Items zu Aktivitäten, Mobilität, Erschöpfung und Schmerz gut verstanden; Schwierigkeiten bei Konzentration, Angst und Kontrolle, besonders für Pflegebedürftige. Vorzug: Aktivitäten vor Mobilität platzieren.",
+  "aufgenommen": "2026-12-24"
+ },
+ {
   "pmid": "43225224",
   "journal": "Front Public Health",
   "year": "2026",
