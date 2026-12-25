@@ -1,5 +1,114 @@
 [
  {
+  "pmid": "43235390",
+  "journal": "BMC Health Serv Res",
+  "year": "2026",
+  "author": "Neziraj M et al.",
+  "pubdate": "18.12.2026",
+  "added": "23.12.2026",
+  "doi": "10.1186/s12913-026-16379-w",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Schweden mit ähnlichem Pflegesystem; Erkenntnisse für Heime in Ländern mit vergleichbarer Infrastruktur übertragbar.",
+  "title": "Prävention von Dekubitus, Mangelernährung und Stürzen in Heimen: Machbarkeitsprüfung eines Schulungsinterventionsprogramms",
+  "sum": "Feasibility-Studie zur Prävention mehrerer häufiger Versorgungsprobleme in vier schwedischen Heimen durch ein strukturiertes Schulungsprogramm (STAIR OF KNOWLEDGE) für das Personal.",
+  "result": "Das Personal berichtete hohe Umsetzungstreue bei den vorgegebenen Programmkomponenten. Organisatorische und technische Barrieren wurden identifiziert; die Beteiligung von diplomierten Pflegekräften war gering. Das Programm wurde insgesamt als annehmbar bewertet, aber technische Probleme und die Frage nach ausreichender Fachtiefe wurden benannt.",
+  "aufgenommen": "2026-12-25"
+ },
+ {
+  "pmid": "43235382",
+  "journal": "BMC Palliat Care",
+  "year": "2026",
+  "author": "Macar M et al.",
+  "pubdate": "06.10.2026",
+  "added": "23.12.2026",
+  "doi": "10.1186/s12904-026-02368-7",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Türkei, vergleichbares Pflegesystem; Familienstruktur als Einflussfaktor auf Spiritualität in Palliativversorgung übertragbar.",
+  "title": "Spiritualität in der Palliativversorgung: Vergleich zwischen Pflegekräften, Patienten und Angehörigen",
+  "sum": "Querschnittsstudie mit je 60 Pflegekräften, Patienten und Angehörigen in einer türkischen Palliativstation; Messung von spirituellem Wohlbefinden mit drei standardisierten Skalen.",
+  "result": "Mittlere Spiritual Well-Being-Skala-Werte: Pflegekräfte 113,78±13,44, Patienten 106,28±14,35, Angehörige 119,15±12,49. Angehörige aus erweiterten Familien zeigten höhere Werte bei Naturharmonie, Patienten aus erweiterten Familien höhere Verbundenheitswerte. Spirituelles Wohlbefinden war insgesamt hoch in allen drei Gruppen.",
+  "aufgenommen": "2026-12-25"
+ },
+ {
+  "pmid": "43235380",
+  "journal": "BMC Med Educ",
+  "year": "2026",
+  "author": "Dashti S et al.",
+  "pubdate": "05.10.2026",
+  "added": "23.12.2026",
+  "doi": "10.1186/s12909-026-10523-0",
+  "pubtype": [
+   "Journal Article",
+   "Comparative Study"
+  ],
+  "errata": [],
+  "transfer": "Iran; methodische Aussage zum Lernformat übertragbar, Kontext außereuropäisch.",
+  "title": "Fallbasiertes Lernen vs. Vorlesung in der Hebammenenausbildung: Wirkung auf Wissenserwerb",
+  "sum": "Quasi-experimentelle Studie mit 54 Hebammenstudentinnen, die entweder reale Fallberichte oder Frontalunterricht zur Brusterkrankung erhielten; Wissenserwerb wurde durch identische Pre- und Post-Tests gemessen.",
+  "result": "Nach Adjustierung für Ausgangsscores erreichte die Fallgruppe signifikant höhere Gesamtergebnisse (p=0,001), besonders bei mittelschweren (p=0,003) und schweren Fragen (p=0,026). Zufriedenheit war in beiden Gruppen hoch und statistisch nicht unterschiedlich. Fallbasiertes Lernen war effektiver in kognitiven Höherstufungen.",
+  "aufgenommen": "2026-12-25"
+ },
+ {
+  "pmid": "43234567",
+  "journal": "Indian J Tuberc",
+  "year": "2026",
+  "author": "T S A et al.",
+  "pubdate": "09.04.2026",
+  "added": "23.12.2026",
+  "doi": "10.1016/j.ijtb.2026.04.007",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Indien; Erkenntnisse zu Barrieren (Angst, Stigma) bei Gesundheitsberufen global relevant, Kontext berufsgenossenschaftlich verschieden.",
+  "title": "Gesundheitserziehung zu früher TB-Diagnostik bei Pflegekräften: Wissen und Einstellung verbessern sich",
+  "sum": "Interventionsstudie mit 240 Pflegekräften in Indien; Effekt einer Schulung (PowerPoint, Videos, Diskussion) auf TB-Screening-Wissen und -Bereitschaft, gemessen mit 4 Wochen Abstand.",
+  "result": "Signifikante Verbesserungen bei Wissen über richtige Maskierung (45,4% auf 72,1%), Patientendistanz (47,5% auf 64,2%) und Einstellung zur jährlichen/halbjährlichen Kontrolle (79,1% auf 95,4%). 99,6% stimmten zu, dass Gesundheitserziehung notwendig sei. Persönliche Testbereitschaft bei Symptomen zeigte keine signifikante Veränderung.",
+  "aufgenommen": "2026-12-25"
+ },
+ {
+  "pmid": "43231434",
+  "journal": "JMIR Hum Factors",
+  "year": "2026",
+  "author": "Jansen P et al.",
+  "pubdate": "23.12.2026",
+  "added": "23.12.2026",
+  "doi": "10.2196/105094",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Deutschland (Aachen), direkt auf deutsches Pflegeheim-Setting übertragbar.",
+  "title": "Pflegekräfte-unterstützte Telezahnmedizin im Pflegeheim: Machbarkeit und Annehmbarkeit",
+  "sum": "Machbarkeitsstudie der zahnmedizinischen Fern-Triage durch speziell geschulte Pflegekräfte mit telemedizinischer Unterstützung bei 11 Heimbewohnern in Aachen.",
+  "result": "10 von 11 Bewohnern (90,9%) schlossen die Untersuchung ab; Bewohner berichteten hohen Komfort und Bereitschaft zur Wiederholung. Die Triage-Entscheidungen stimmten vollständig mit klinischen Befunden überein, ohne übersehene dringende Befunde. Strukturelle Befunde wurden zuverlässig erkannt (Sensitivität ≥88,9%), frühe Karies aber nur in 54,5% der Fälle detektiert.",
+  "aufgenommen": "2026-12-25"
+ },
+ {
+  "pmid": "43226738",
+  "journal": "JMIR Res Protoc",
+  "year": "2026",
+  "author": "Halbig C et al.",
+  "pubdate": "22.12.2026",
+  "added": "22.12.2026",
+  "doi": "10.2196/101526",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Deutschland (Halle/Saale), deutsches Pflegeheim-Setting; Ergebnisse relevant für Versorgungspraxis.",
+  "title": "Partizipative Entwicklung eines AR-gestützten Informations-Dashboards für Pflegeheime",
+  "sum": "Qualitatives Forschungsprotokoll zur Partizipativen Entwicklung eines Augmented-Reality-Tools, das Pflegekräften fragmentierte Informationen bei der Pflege direkt am Bewohner bereitstellen soll.",
+  "result": "Frühe Entwicklungsphase (Stand Dezember 2026). Qualitative Daten werden durch Fokusgruppen mit ca. 10–12 Pflegekräften erhoben und iterativ in die technische Entwicklung integriert. Erste Erkenntnisse zu den Anforderungen von Pflegekräften an kontextsensitive digitale Lösungen werden bis Ende 2026/Anfang 2027 erwartet.",
+  "aufgenommen": "2026-12-25"
+ },
+ {
   "pmid": "43230926",
   "journal": "Nurs Open",
   "year": "2026",
