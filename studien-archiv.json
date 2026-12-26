@@ -1,5 +1,115 @@
 [
  {
+  "pmid": "43235893",
+  "journal": "Nurs Open",
+  "year": "2026",
+  "author": "Jacobs EP et al.",
+  "pubdate": "Dez. 2026",
+  "added": "24.12.2026",
+  "doi": "10.1002/nop2.71137",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Südafrika – Advanced Practice vorhanden, aber strukturelle Hemmnisse; für Deutschland relevant hinsichtlich Implementierungshürden neuer Rollen",
+  "title": "Implementierungshürden für Advanced-Practice-Pflegekräfte in der Psychiatrie: Qualitative Studie",
+  "sum": "Qualitative explorative Studie mit 27 psychiatrischen Advanced-Nurse-Praktiziernden aus drei Fachkliniken in Südafrika; Fokusgruppen-Interviews zu Barrieren und Hindernissen der Implementierung ihrer erweiterten Kompetenzen in der klinischen Praxis.",
+  "result": "Drei Hauptthemen: Barrieren (Rollenlclarifikation, mangelnde Unterstützungssysteme, Platzierung in Primärversorgung), ineffektive Nutzung (unter-Auslastung durch Hospitalisierung statt primärer Versorgung), Rollenkonfusion (mangelnde Autonomie, Ausschluss aus Multidisziplinarität). Trotz ihrer Qualifikationen konnten Advanced-Nurse-Praktizierende nicht unabhängig praktizieren; Rollenklfheit war zentral für Versorgungsqualität.",
+  "aufgenommen": "2026-12-26"
+ },
+ {
+  "pmid": "43235343",
+  "journal": "BMC Pregnancy Childbirth",
+  "year": "2026",
+  "author": "Mao Y et al.",
+  "pubdate": "05.10.2026",
+  "added": "23.12.2026",
+  "doi": "10.1186/s12884-026-10023-5",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "China – ähnliche geburtshilfliche Strukturen und Risikoeinschätzung wie deutschsprachige Länder",
+  "title": "Prognose und Pflegetriage bei Präeklampsie mit HELLP-Syndrom: klinische Vorhersagefaktoren",
+  "sum": "Retrospektive Kohortenstudie mit 72 Frauen mit Präeklampsie (27 mit HELLP-Syndrom), Identifikation von Prädiktoren für HELLP-Progression anhand routinemäßig gemessener hämodynamischer und laborchemischer Parameter.",
+  "result": "Neonatale Überlebensrate war in der HELLP-Gruppe signifikant niedriger (10/27, 37%) als ohne HELLP (31/45, 68,9%). Erhöhte systolische Blutdruck (SBP), Gesamtbilirubin (TB) und Alanin-Aminotransferase (ALT) unterschieden sich signifikant zwischen Gruppen. Multivariable logistik Regression identifizierte TB (adjustiertes OR 1,40 pro µmol/l), ALT (OR 1,02 pro U/l) und SBP (OR 1,14 pro mm Hg) als unabhängige Prädiktoren. Dreivariablen-Panel erreichte AUC von 0,982 (95%-KI 0,959–1,000) mit Sensitivität 100% und Spezifität 91,1%.",
+  "aufgenommen": "2026-12-26"
+ },
+ {
+  "pmid": "43235293",
+  "journal": "BMC Infect Dis",
+  "year": "2026",
+  "author": "Dumic I et al.",
+  "pubdate": "14.11.2026",
+  "added": "23.12.2026",
+  "doi": "10.1186/s12879-026-14788-0",
+  "pubtype": [
+   "Journal Article",
+   "Multicenter Study"
+  ],
+  "errata": [],
+  "transfer": "USA – Hospital-at-Home ist anderes Konzept als deutsche ambulante Pflege, aber Risikoschichtung bei Harnwegsinfekten relevant",
+  "title": "Bakteriämie bei Pyelonephritis in der Homecare: Risikofaktoren und Versorgungsergebnisse",
+  "sum": "Retrospektive Multicenter-Studie mit 221 Patienten mit akuter Pyelonephritis in einem US-amerikanischen Hospital-at-Home-Programm (Juli 2020–Januar 2026), Vergleich von Patienten mit und ohne Bakteriämie bezüglich Risikofaktoren und Outcomes.",
+  "result": "28,5% der Patienten (n=63) entwickelten Bakteriämie. Hemodialyse (adjustiertes OR 6,11, 95%-KI 1,79–24,95) und Sepsis (adjustiertes OR 3,42, 95%-KI 1,66–7,14) waren stärkste Prädiktoren. Patienten mit Bakteriämie hatten längere Gesamtaufenthaltsdauer und längere Homecare-Aufenthaltsdauer. Keine Todesfälle in beiden Gruppen. Escherichiacoli war dominanter Isolat (46,0%).",
+  "aufgenommen": "2026-12-26"
+ },
+ {
+  "pmid": "43235177",
+  "journal": "BMC Health Serv Res",
+  "year": "2026",
+  "author": "Kim H et al.",
+  "pubdate": "01.10.2026",
+  "added": "23.12.2026",
+  "doi": "10.1186/s12913-026-15699-1",
+  "pubtype": [
+   "Journal Article",
+   "Systematic Review"
+  ],
+  "errata": [],
+  "transfer": "Internationale Evidenz aus standardisierten Systemen; übertragbar auf strukturale Unterschiede zwischen deutschen Versorgungssektoren",
+  "title": "Patient- und familienorientierte Versorgung: systematische Übersicht über Elemente, Modelle und Ergebnisse in Akut-, Gemeinde- und Langzeitpflege",
+  "sum": "Umbrella Review von 63 systematischen Übersichten (2017–2026) zur patientenzentrierten Versorgung in Akutpflege, Gemeindepflege und Langzeitpflege, Vergleich von Versorgungselementen, Liefermodellen und Versorgungsergebnissen.",
+  "result": "Akutpflege betont Familieneinbeziehung und Edukation mit kurzfristigen Ergebnissen. Gemeindepflege zeigt breiteste Palette von Elementen und Outcomes (Selbstwirksamkeit, Autonomie, Lebensqualität, Angehörigenbelastung). Langzeitpflege: Umgebungsunterstützung und Mitarbeiterschulung dominant, aber weniger Angehörigenoutcomes. Präsenzformate überwiegen; digitale/hybride Ansätze konzentrieren sich auf Gemeindepflege.",
+  "aufgenommen": "2026-12-26"
+ },
+ {
+  "pmid": "43235160",
+  "journal": "BMC Health Serv Res",
+  "year": "2026",
+  "author": "Šeblová J et al.",
+  "pubdate": "03.10.2026",
+  "added": "23.12.2026",
+  "doi": "10.1186/s12913-026-15715-4",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Tschechien, vergleichbare Anforderungen an Pflegekräfte in zentraleuropäischen Systemen",
+  "title": "Psychische Belastung und Teamdynamik: Machbarkeitsstudie von Einzelinterventionen und Teamtrainings für Pflegekräfte",
+  "sum": "Feasibility-Studie mit 268 Pflegekräften aus fünf Krankenhäusern in Tschechien, die zwei Interventionen zur psychischen Gesundheit und zum Wohlbefinden erprobt: ein 90-minütiger Workshop (n=140) sowie ein Teamtraining mit Führungskräfte-Schulung zu emotionaler Intelligenz (n=128).",
+  "result": "Beide Formate waren akzeptabel. Im Teamtraining berichteten 63% der Teilnehmer verbesserte Kommunikation mit Vorgesetzten, 61% neue Informationen, 51% verbesserte praktische Fähigkeiten. Barrieren waren Planungsschwierigkeiten und verlängerte Durchführung (3–5 statt 2 Monate). Über alle Gruppen hinweg berichteten 19% psychologische Belastung und 25% reduziertes Wohlbefinden; 14,6% erwogen Berufsausstieg.",
+  "aufgenommen": "2026-12-26"
+ },
+ {
+  "pmid": "43235144",
+  "journal": "BMC Med Educ",
+  "year": "2026",
+  "author": "Solana MJ et al.",
+  "pubdate": "05.10.2026",
+  "added": "23.12.2026",
+  "doi": "10.1186/s12909-026-10478-2",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Spanien, ähnliche PICU-Strukturen und Pflegequalifikationen wie Deutschland",
+  "title": "Strukturiertes Ernährungstraining für Pflegepersonal in der Kinderintensivpflege",
+  "sum": "Bedarfserhebung bei 72 Pflegekräften und Pflegeassistenten einer Kinderkrankenintensivstation in Spanien zu Wissenslücken in Ernährungstherapie und Design eines multidisziplinären, kompetenzbasierten Schulungsprogramms.",
+  "result": "73,6% der Teilnehmer hatten keine vorherige Ernährungsschulung. Erhebliche Wissenslücken identifiziert bei: Formelauswahl (77,8%), Manage ment spezieller klinischer Zustände (65,3%), Komplikationsmanagement (70,8%). 90,3% berichteten Schulungsbedarf. Blended-Learning-Ansatz (Online-Module + Präsenztraining + Workshops) war bevorzugte Modality.",
+  "aufgenommen": "2026-12-26"
+ },
+ {
   "pmid": "43235390",
   "journal": "BMC Health Serv Res",
   "year": "2026",
