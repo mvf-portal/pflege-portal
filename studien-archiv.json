@@ -1,5 +1,114 @@
 [
  {
+  "pmid": "43242160",
+  "journal": "J Nurs Manag",
+  "year": "2026",
+  "author": "Aldahmashi H et al.",
+  "pubdate": "2026",
+  "added": "26.12.2026",
+  "doi": "10.1155/jonm/3500670",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Saudi-Arabien, aber COM-B-Barrieren zur Leitlinienumsetzung gelten für Deutschland.",
+  "title": "Diabetes-Leitlinien in der Primärversorgung: Was Pflegekräfte zur Umsetzung behindert",
+  "sum": "Qualitative Studie mit 12 Krankenpflegerinnen und 5 Managern in Saudi-Arabien zu Barrieren und Förderfaktoren bei der Umsetzung nationaler Diabetes-Leitlinien in Primärversorgungszentren, analysiert mit COM-B-Framework.",
+  "result": "Fünf Themenbereiche nach COM-B: Capability (mangelnde strukturierte Schulung), Opportunity (Organisationsdruck, fragmentierte Systeme, ärztliche Leitliniengestaltung), Motivation (berufliches Engagement, externe Anerkennung). Schwache Trainings-Praxis-Vernetzung als Hauptbarriere (54%), Zeitmangel (51%), Kapazitätsgrenzen (43%).",
+  "aufgenommen": "2026-12-27"
+ },
+ {
+  "pmid": "43242153",
+  "journal": "J Nurs Manag",
+  "year": "2026",
+  "author": "Yu M et al.",
+  "pubdate": "2026",
+  "added": "26.12.2026",
+  "doi": "10.1155/jonm-26-02894",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "China; Organisationsversprechen und Burnout sind universelle Prädiktoren für Personalverlust.",
+  "title": "Verbrannte Pflegekräfte, stille Kündigung: Vertragsbruch führt zu Rückzug aus der Arbeit",
+  "sum": "Querschnittstudie mit 627 chinesischen Krankenpflegern zu Zusammenhängen zwischen wahrgenommenem Vertragsbruch, Burnout und «stillem Kündigen» (Reduktion von Arbeitseinsatz ohne formale Kündigung).",
+  "result": "Psychologischer Vertragsbruch korreliert mit Burnout (r=0,495) und stiller Kündigung (r=0,540). Burnout vermittelt 35,0% der Assoziation zwischen Vertragsbruch und stiller Kündigung (indirekter Effekt 0,387, 95% CI 0,302–0,478). Direkteffekt bleibt signifikant, aber abgeschwächt.",
+  "aufgenommen": "2026-12-27"
+ },
+ {
+  "pmid": "43241920",
+  "journal": "Scand J Prim Health Care",
+  "year": "2026",
+  "author": "Granheim Thorstvedt M et al.",
+  "pubdate": "25.12.2026",
+  "added": "25.12.2026",
+  "doi": "10.1080/02813432.2026.2780969",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Norwegen, direkter Bezug zu deutschen Homecare-Strukturen und Pflegefachkräften.",
+  "title": "Wundbehandlung in der Häuslichen Pflege: Balance zwischen klinischem Urteil und Routinen",
+  "sum": "Qualitative Studie mit 9 norwegischen Homecare-Krankenpflegerinnen zu ihren Erfahrungen bei Wundbehandlung, Entscheidungsfindung und Patientennähe.",
+  "result": "Drei Hauptthemen: Navigation zwischen klinischem Urteil und Verfahrensrichtlinien, Management divergierender Wundbewertungen zwischen Fachpersonen, Patientennähe als Fundament sicherer Beurteilung. Mangelnde Klarheit zwischen Wundbehandlung und Wundtherapie, Bedarf für evidenzbasierte Schulung und Assessmenttools.",
+  "aufgenommen": "2026-12-27"
+ },
+ {
+  "pmid": "43235366",
+  "journal": "BMC Health Serv Res",
+  "year": "2026",
+  "author": "Engen T et al.",
+  "pubdate": "03.10.2026",
+  "added": "23.12.2026",
+  "doi": "10.1186/s12913-026-15772-9",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Norwegen, vergleichbares skandinavisches Gesundheitssystem; Zentralisierung auch deutsche Trend.",
+  "title": "Isolierte Hebammen bei Notfalltransporten: Stressoren und Unterstützungsbedarf",
+  "sum": "Qualitative Studie mit 8 norwegischen Hebammen zu ihren Erfahrungen bei begleitetem Nottransport schwangerer Frauen über lange Distanzen, basierend auf Zentralisierung der Geburtshilfe.",
+  "result": "Vier zentrale Befunde: Entscheidungsfindung in Isolation, starke professionelle Identität, organisatorische Unsicherheit mit Stresserleben, sowie ambivalente Erfahrungen (Risiken, aber auch ermutigende Momente bei Spontangeburten). Hebammen fordern bessere Unterstützungssysteme und Interprofessionalität.",
+  "aufgenommen": "2026-12-27"
+ },
+ {
+  "pmid": "43235188",
+  "journal": "BMC Med Educ",
+  "year": "2026",
+  "author": "Mukona D et al.",
+  "pubdate": "05.10.2026",
+  "added": "23.12.2026",
+  "doi": "10.1186/s12909-026-10537-8",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "UAE und USA; Barrieren (Zeit, Personal, Theorie-Praxis-Lücke) sind universell in Pflegesystemen.",
+  "title": "Dekubitusprophylaxe-Wissen bei Pflegestudierenden: Barrieren zwischen Theorie und Praxis",
+  "sum": "Mixed-Methods-Studie mit 133 Pflegestudierenden in den USA zu Wissen über Dekubitusprophylaxe und wahrgenommenen Barrieren bei praktischer Umsetzung.",
+  "result": "Studierende erreichten im Durchschnitt 19,9 ± 5,2 von 31 Punkten (64,1%); nur 20,3% erfüllten Schwellenwert ≥80% (gutes Wissen), 42,1% moderate, 37,6% schlechte Kenntnisse. Leistung bei bejahten Items 79,7% vs. bei verneinten Items 40,5%. Hauptbarrieren: schlechte Trainings-Praxis-Vernetzung (54%), Zeitmangel (51%), Personalknappheit (43%). Bedarf: regelmäßiges Training, Simulation, aktualisierte Richtlinien.",
+  "aufgenommen": "2026-12-27"
+ },
+ {
+  "pmid": "43227117",
+  "journal": "Adv Gerontol",
+  "year": "2026",
+  "author": "Bezuglyy TA et al.",
+  "pubdate": "2026",
+  "added": "22.12.2026",
+  "doi": "10.34922/AE.2026.39.5.011",
+  "pubtype": [
+   "English Abstract",
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Russisches Versorgungssystem; Mechanismus (Intervention mit Assessment) ist kontextunabhängig anwendbar.",
+  "title": "Psychotherapie mit Angehörigen von Demenzkranken: Angst und Stress senken durch begleitete geriatrische Assessments",
+  "sum": "Bei 5 pflegenden Angehörigen von Demenzkranken wurde untersucht, wie eine integrierte Kognitiv-Verhaltenstherapie mit geriatrischem Assessment zwischen den Sitzungen ihre Angst und Belastung beeinflusst.",
+  "result": "Reaktive Angst sank von 61 auf 35 Punkte (Δ=42,6%), persönliche Angststabilität von 50 auf 40 Punkte, Wahrnehmter Stress von 33 auf 20 Punkte (Δ=39,4%). Bayessche Faktoren zeigten sehr starke Evidenz. Pflegende berichteten mehr Akzeptanz der Diagnose und strukturierte Handlungspläne.",
+  "aufgenommen": "2026-12-27"
+ },
+ {
   "pmid": "43235893",
   "journal": "Nurs Open",
   "year": "2026",
