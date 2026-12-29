@@ -1,5 +1,115 @@
 [
  {
+  "pmid": "43250023",
+  "journal": "J Eval Clin Pract",
+  "year": "2027",
+  "author": "Aqtam I et al.",
+  "pubdate": "Feb. 2027",
+  "added": "28.12.2026",
+  "doi": "10.1111/jep.70840",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Westjordanland – Befunde zu Fallstricken der Fremdbeurteilung übertragen auf alle Versorgungen mit kognitiv beeinträchtigten Pflegebedürftigen.",
+  "title": "Was will der Patient wirklich? Aussagen trennen von ihrer Deutung in der palliativ-neurologischen Versorgung",
+  "sum": "Qualitative Studie mit 15 Patienten mit progressiven neurologischen Erkrankungen, 8 pflegenden Angehörigen und 10 Pflegefachpersonen in Palliativ-Settings im Westjordanland, die untersucht, wie Patientenäußerungen interpretiert und durch Angehörige reinterpretiert werden.",
+  "result": "Patienten drückten Bedeutsames durch Sprache und Körper, Beziehungs- und Objektbezüge aus, deren Sinn Interpretation erforderte. Angehörige trugen erhebliche Deutungslasten und Unsicherheit; Fachleute benannten das Risiko der Deutungssubstitution, bei der Angehörigenschilderungen Patientenbedeutung ersetzen. Einige Angehörige unterschieden Artikulationsverlust von Bedeutungsverlust. Handlungsempfehlung: Vor jeder Maßnahme die Datenquelle klären – wessen Aussage liegt vor.",
+  "aufgenommen": "2026-12-29"
+ },
+ {
+  "pmid": "43249755",
+  "journal": "Front Public Health",
+  "year": "2026",
+  "author": "Yuan M et al.",
+  "pubdate": "14.12.2026",
+  "added": "28.12.2026",
+  "doi": "10.3389/fpubh.2026.1977116",
+  "pubtype": [
+   "Journal Article",
+   "Multicenter Study"
+  ],
+  "errata": [],
+  "transfer": "China – quantitative Effekte auf Patienten und Angehörige übertragbar, Versorgungskontext ähnlich, aber Unterschiede in Finanzierung und Pflegeausbildung zu beachten.",
+  "title": "Familienzentrierte Pflege bei älteren Patienten: Bessere Selbstmanagement und weniger Stress für Angehörige",
+  "sum": "Retrospektive Kohortenstudie aus 3 chinesischen Krankenhäusern mit Propensity-Score-Matching: Ältere Patienten-Angehörigen-Dyaden mit familienzentrierter Pflegepathway vs. Standardversorgung über 20 Wochen mit gemessenem Ergebnis.",
+  "result": "Bei dyadic nursing sank die psychologische Belastung der Angehörigen um 3,8 Punkte, die Pflegefähigkeit stieg um 8,3 Punkte und das Patientenselbstmanagement um 8,67 Punkte (alle signifikant). Pfadanalyse zeigte indirekte Effekte über Angehörigenbelastung und -kapazität. Die Studie stellt dar, dass Angehörigenwellbeing und Pflegefähigkeit zentral für besseres chronisches Krankheitsmanagement älterer Patienten sind.",
+  "aufgenommen": "2026-12-29"
+ },
+ {
+  "pmid": "43249714",
+  "journal": "Front Public Health",
+  "year": "2026",
+  "author": "Li J et al.",
+  "pubdate": "14.12.2026",
+  "added": "28.12.2026",
+  "doi": "10.3389/fpubh.2026.2065621",
+  "pubtype": [
+   "Journal Article",
+   "Multicenter Study"
+  ],
+  "errata": [],
+  "transfer": "China – Konzept der Cluster-basierten Intervention bei unterlassener Pflege, aber Organisationsunterschied zu Deutschland berücksichtigen.",
+  "title": "Unterlassene Pflegeleistungen im OP: Typisierung und assoziierte Faktoren bei 383 Pflegekräften",
+  "sum": "Querschnittsstudie mit 383 Operationssaal-Pflegekräften aus 11 Krankenhäusern in Foshan, China; Latent Profile Analysis zur Identifikation von Clustern unterlassener Pflegeleistungen und multinominale logistische Regression zu assoziierten Faktoren.",
+  "result": "Drei Cluster identifiziert: niedrig-ausgewogenes Omissions-Profil (47,8%), sicherheits-gepuffertes Omissions-Profil (38,6%), präparations-kommunikations-dominantes Omissions-Profil (13,6%). Assoziiert mit Cluster waren Alter, Position, Anstellungstyp, Krankenhausebene, klinische Führung und berufliche Werte (alle p < 0,05). Die Studie zeigt heterogene Muster unterlassener Pflege und identifiziert Hochrisiko-Gruppen für gestaffelte Interventionen.",
+  "aufgenommen": "2026-12-29"
+ },
+ {
+  "pmid": "43245444",
+  "journal": "Health Aff Sch",
+  "year": "2026",
+  "author": "Kwon JH et al.",
+  "pubdate": "10.12.2026",
+  "added": "28.12.2026",
+  "doi": "10.1093/haschl/qxag342",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "USA, Residential Care Communities sind nicht mit Pflegeheimen gleichzusetzen, aber regulatorische Logik ähnlich.",
+  "title": "Personalausstattung in Wohngemeinschaften für ältere Menschen: Effekt von staatlichen Vorgaben und Mindestlöhnen",
+  "sum": "US-amerikanische Querschnittsstudie mit national repräsentativen Daten (gewichtet n = 21.101) zu Assoziationen zwischen staatlichen Personalbemessungs-Vorgaben, Mindestlohngesetzen und tatsächlicher Personalausstattung in Residential Care Communities (US-Langzeitpflegeeinrichtungen ohne ärztliche Versorgung).",
+  "result": "Personalbemessungs-Vorgaben waren assoziiert mit höheren FTE insgesamt, bei Assistenzkräften und in der Aktivierungsbetreuung. Höhere Mindestlöhne waren assoziiert mit niedrigeren Gesamt- und Assistenten-FTE. Die Befunde deuten darauf hin, dass regulatorische Anforderungen die Personalausstattung auf unterschiedliche Wege beeinflussen – Vorgaben erhöhen die Besetzung, Lohnregelungen können unter Druck entlastend wirken, wenn keine zusätzliche Finanzierung folgt.",
+  "aufgenommen": "2026-12-29"
+ },
+ {
+  "pmid": "43244701",
+  "journal": "J Nurs Manag",
+  "year": "2026",
+  "author": "Bassi E et al.",
+  "pubdate": "2026",
+  "added": "28.12.2026",
+  "doi": "10.1155/jonm/3670274",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Italien, qualitative Methoden zur Implementierungsforschung, vergleichbare Organisationsstrukturen und Ausbildungssysteme.",
+  "title": "Primary Nursing in der Klinik: Erfolgsfaktoren und Hürden bei der Einführung",
+  "sum": "Qualitative Studie mit 33 Pflegekräften und Leitungspersonen aus fünf Stationen eines italienischen Akutkrankenhauses zu Implementierungshemmnissen und -förderern bei der Einführung von Primary Nursing als personenzentriertes Modell.",
+  "result": "Fördernd wirkten intrinsische Motivation der Pflegekräfte, praxisnahe Schulung, sichtbare Unterstützung durch Trainer und kollegiales Lernen. Hemmende Faktoren waren Personalknappheit, mangelnde Führungskontinuität und geringe interprofessionelle Beteiligung; COVID-19 unterbrach frühe Implementierungsbemühungen. Die Studie zeigt, dass gelungene Implementierung mehr als strukturelle Anpassung erfordert: anhaltende Führung, adäquate Personalausstattung und Alignment zwischen Training und Praxis sind essentiell.",
+  "aufgenommen": "2026-12-29"
+ },
+ {
+  "pmid": "43154011",
+  "journal": "Patient Educ Couns",
+  "year": "2026",
+  "author": "Arayess L et al.",
+  "pubdate": "01.12.2026",
+  "added": "08.12.2026",
+  "doi": "10.1016/j.pec.2026.110440",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Niederlande, vergleichbare kurative Strukturen und Ausbildung, qualitativ-implementativ.",
+  "title": "Gewichtsgespräche mit Kindern und Eltern: Barrieren und Chancen aus Pflegeperspektive",
+  "sum": "Qualitative Studie mit 10 Fokusgruppen und 52 Fachpersonen in der niederländischen Kinderversorgung zu wahrgenommenen Hemmnissen und Förderern bei gewichts- und lebensstilebezogenen Gesprächen mit Kindern und Familien.",
+  "result": "Fachleute identifizierten multiple, vernetzte Faktoren: Hemmend wirkten wahrgenommene geringe Motivation von Familien, schlechte Fachperson-Familie-Beziehung, Zeitmangel, berufliche Einstellungen und fehlende Tools. Förderlich waren persönlichkeitsorientierte Zugänge, therapeutische Beziehung und professionelle Haltung. Zentral war die Beobachtung, dass Fachleute die Motivation von Familien oft falsch einschätzten. Empfehlung: Reflexion über eigene Interpretationen und personalisierte, nicht-wertendes Kommunikationstraining.",
+  "aufgenommen": "2026-12-29"
+ },
+ {
   "pmid": "43243283",
   "journal": "BMJ Open",
   "year": "2026",
