@@ -1,5 +1,97 @@
 [
  {
+  "pmid": "43256896",
+  "journal": "Scand J Caring Sci",
+  "year": "2027",
+  "author": "Søvde BE et al.",
+  "pubdate": "März 2027",
+  "added": "30.12.2026",
+  "doi": "10.1111/scs.70352",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Norwegen, Langzeitpflege-Setting mit Vergleichbarkeit zu deutschen Heimen",
+  "title": "Pflegende Angehörige im Heim: Was sie von Qualität, Beteiligung und Zusammenarbeit brauchen",
+  "sum": "Qualitative Studie mit Fokusgruppeninterviews bei 12 pflegenden Angehörigen in norwegischen Heimen, die ein Alltags-Wohlbefindsprogramm umsetzen; Exploration ihrer Erfahrungen mit Versorgungsqualität und Einbindung.",
+  "result": "Drei Themenbereiche: (1) Bewertung der alltäglichen Heimpflege durch Aktivitäten, soziale Partizipation und individuelle Versorgung; (2) Vertrauen durch positive Mitarbeiterkontakte, aber Unsicherheit durch unklar kommunizierte Erwartungen; (3) Bedarf der Angehörigen, gehört, in ihrer Expertise anerkannt und für ihre Pflegerolle gewürdigt zu werden. Regelmäßiger Kontakt mit namentlich zuständigen Fachkräften und systematische Nutzung von Angehörigenwissen fördern Collaboration.",
+  "aufgenommen": "2026-12-31"
+ },
+ {
+  "pmid": "43256790",
+  "journal": "J Glob Health",
+  "year": "2026",
+  "author": "Kalhan TA et al.",
+  "pubdate": "30.12.2026",
+  "added": "30.12.2026",
+  "doi": "10.7189/jogh.16.04396",
+  "pubtype": [
+   "Journal Article",
+   "Validation Study"
+  ],
+  "errata": [],
+  "transfer": "Singapur, aber Screening-Prinzipien für deutsches Case Management übertragbar",
+  "title": "Screening für diabetischen Fuß: Einfaches Verfahren für Gemeindepflege und Angehörige",
+  "sum": "Validierungsstudie eines vereinfachten Screening-Tools für nichtmedizinisches Personal und Angehörige, um Hochrisiko-Patienten mit diabetischen Fußkomplikationen in der Gemeinde zu erkennen.",
+  "result": "999 Teilnehmende (78% ≥60 Jahre). Vollständiges und verkürztes Tool zeigten exzellente Diskriminanz gegen die Referenznorm (AUC=0,94). Verkürztes Modell: Sensitivität 0,86, Spezifität 0,96. Ermöglicht Dezentralisierung der Früherkennung in Gemeinde und Häuslichkeit.",
+  "aufgenommen": "2026-12-31"
+ },
+ {
+  "pmid": "43256776",
+  "journal": "J Nurs Manag",
+  "year": "2026",
+  "author": "Kim GS et al.",
+  "pubdate": "2026",
+  "added": "30.12.2026",
+  "doi": "10.1155/jonm/8310293",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Korea, Dialysepflege; Belastungsstruktur vergleichbar mit Deutschland",
+  "title": "Dialysepflege: Kognitiver Stress und Hausarbeit erhöhen Muskelbeschwerden",
+  "sum": "Querschnittsstudie bei 163 koreanischen Dialysepflegerinnen zur Assoziation zwischen beruflichen Anforderungen und muskuloskelettalen Symptomen; Prüfung, ob Jobressourcen puffern.",
+  "result": "81 % berichteten muskuloskelettale Symptome. Höhere kognitive Anforderungen (OR=1,04 pro Kategorie, adjustiert) und längere tägliche Hausarbeit (OR=2,28 pro Kategorieanstieg, p<0,05) waren unabhängig assoziiert. Hypothetisierte Pufferwirkung von Jobressourcen (Autonomie, Support) ließ sich statistisch nicht nachweisen.",
+  "aufgenommen": "2026-12-31"
+ },
+ {
+  "pmid": "43256770",
+  "journal": "Nurs Open",
+  "year": "2027",
+  "author": "Sato T",
+  "pubdate": "Jan. 2027",
+  "added": "30.12.2026",
+  "doi": "10.1002/nop2.71178",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Japan, strukturierte Peer-Learning-Intervention; Modell für deutsche Supervision und Fortbildung",
+  "title": "Fallkonferenzen in der Gemeindepflege: Wie strukturierte Peer-Reflexion die Fachkompetenz stärkt",
+  "sum": "Mixed-Methods-Studie in vier japanischen Gesundheitszentren, die prüft, ob ein strukturiertes Modell für Fallkonferenzen als Fortbildung die Pflegekompetenzen und Teamdynamik von Gemeindepflegerinnen verbessert.",
+  "result": "Nach 6 Monaten Implementierung: Eigeneinschätzung der Pflegefähigkeiten stieg signifikant (Cohen d=0,50), Teamfunktionen verbesserten sich (d=0,40). Qualitative Interviews (31 Teilnehmerinnen) bestätigten bessere Fallanalysen und Klientenorientierung. Effekte variierten aber je nach Standort; Kontrollstudien erforderlich.",
+  "aufgenommen": "2026-12-31"
+ },
+ {
+  "pmid": "43255639",
+  "journal": "Front Public Health",
+  "year": "2026",
+  "author": "Grzegorczyk-Dybała A et al.",
+  "pubdate": "15.12.2026",
+  "added": "30.12.2026",
+  "doi": "10.3389/fpubh.2026.2026901",
+  "pubtype": [
+   "Journal Article",
+   "Multicenter Study"
+  ],
+  "errata": [],
+  "transfer": "Polen, europäischer Kontext; Personalengpässe in ICU sind übertragbar",
+  "title": "Unterlassene Pflege auf der Intensivstation: Mangelverwaltung fördert Stress und ethische Konflikte",
+  "sum": "Querschnittstudie in polnischen Intensivstationen zur Häufigkeit von nicht erbrachter Pflege wegen Zeit- und Personalknappheit und deren Zusammenhang mit Arbeitsstress, ethischem Klima und Jobzufriedenheit.",
+  "result": "Mittlere Skorewerte für unterlassene Pflege: 1,75 von 3 Punkten. Höhere Quote unterlassener Pflege korrelierte mit mehr Stresserleben (r=0,468, p<0,001), schlechterem ethischem Klima (r=−0,349, p<0,001), niedrigerer Pflegequalität nach Eigeneinschätzung (r=−0,339, p<0,001) und geringerer Jobzufriedenheit (r=−0,302, p<0,001). Stationen mit ≥20 Betten zeigten höchste Mangelverwaltung und Stress. Personalzahl im Dienst war positiv mit Stresserleben verbunden.",
+  "aufgenommen": "2026-12-31"
+ },
+ {
   "pmid": "43252749",
   "journal": "Br J Hosp Med (Lond)",
   "year": "2026",
