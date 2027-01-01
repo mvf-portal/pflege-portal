@@ -2466,68 +2466,48 @@ const DB = [
 
 // Momentaufnahme neuester Studien (PubMed, nach Datum sortiert) — deutsche Zusammenfassungen
 // === STUDIES-BLOCK-START (taeglich 06:00 Uhr von GitHub Actions ersetzt) ===
-const SNAP_DATE = "31. Dez. 2026, 05:22 Uhr";
+const SNAP_DATE = "1. Jan. 2027, 05:00 Uhr";
 const SNAP_STATUS = "neu";
 const STUDIES = [
   {
-    journal:"Scand J Caring Sci", year:"2027", pmid:"43256896",
-    author:"Søvde BE et al.", pubdate:"März 2027",
-    added:"30.12.2026", doi:"10.1111/scs.70352",
+    journal:"Br J Community Nurs", year:"2027", pmid:"43262302",
+    author:"Case L", pubdate:"02.01.2027",
+    added:"31.12.2026", doi:"10.12968/bjcn.2025.0216",
+    pubtype:["Journal Article", "Review"], errata:[],
+    title:"Fachkrräfte halten nicht in der Gemeindepflege: Was Leitungskräfte bewirken können",
+    sum:"Literaturübersicht mit Thesensynthese zu Personalfluktuation in englischen Gemeindepflegeteams und Einflussfaktoren auf Verbleib.",
+    result:"Schlüsselfaktoren: schlanke Administration, gerechte Workload-Verteilung, faire Bezahlung, Berufsentwicklung. Investition in spezialisierte Distriktpflege-Leitungskräfte könnte Frühabgänger halten und Progression unterstützen. Ohne Management und Zeit verfällt Moral und Verbleib.",
+    transfer:"Grossbritannien, Community Nursing mit deutschem Äquivalent; Managementrolle auf Evidenz-Basis."
+  },
+  {
+    journal:"Front Public Health", year:"2026", pmid:"43261443",
+    author:"Wieczorek-Wójcik B et al.", pubdate:"16.12.2026",
+    added:"31.12.2026", doi:"10.3389/fpubh.2026.2006176",
     pubtype:["Journal Article"], errata:[],
-    title:"Pflegende Angehörige im Heim: Was sie von Qualität, Beteiligung und Zusammenarbeit brauchen",
-    sum:"Qualitative Studie mit Fokusgruppeninterviews bei 12 pflegenden Angehörigen in norwegischen Heimen, die ein Alltags-Wohlbefindsprogramm umsetzen; Exploration ihrer Erfahrungen mit Versorgungsqualität und Einbindung.",
-    result:"Drei Themenbereiche: (1) Bewertung der alltäglichen Heimpflege durch Aktivitäten, soziale Partizipation und individuelle Versorgung; (2) Vertrauen durch positive Mitarbeiterkontakte, aber Unsicherheit durch unklar kommunizierte Erwartungen; (3) Bedarf der Angehörigen, gehört, in ihrer Expertise anerkannt und für ihre Pflegerolle gewürdigt zu werden. Regelmäßiger Kontakt mit namentlich zuständigen Fachkräften und systematische Nutzung von Angehörigenwissen fördern Collaboration.",
-    transfer:"Norwegen, Langzeitpflege-Setting mit Vergleichbarkeit zu deutschen Heimen"
+    title:"Mehr Pflegepersonal in der Intensivpflege: Wirtschaftlichkeit der Dekubitusreduktion",
+    sum:"Modellgestützte Kosteneffektivitätsanalyse in einer polnischen Intensivstation, ob eine Erhöhung der Pflegepersonalstunden um 1h pro Patientenfall Druckgeschwüre reduziert.",
+    result:"Eine Stunde mehr Pflege pro Patient und Tag kostete 60.930 EUR pro Jahr und verhinderte 1,36 Druckgeschwürtage; Kosteneinsparungen durch weniger Behandlungstage (841 EUR) deckten nur 1,9% der Personalkosten. Zeigt: Staffing-Gewinne liegen nicht in direkten Dekubitus-Einsparungen, sondern in breiterem Versorgungsergebnis.",
+    transfer:"Polen mit vergleichbarem System, direkte Sichtbarkeit von Personalbemessung-Effekten auf häufige Schäden."
   },
   {
-    journal:"J Glob Health", year:"2026", pmid:"43256790",
-    author:"Kalhan TA et al.", pubdate:"30.12.2026",
-    added:"30.12.2026", doi:"10.7189/jogh.16.04396",
-    pubtype:["Journal Article", "Validation Study"], errata:[],
-    title:"Screening für diabetischen Fuß: Einfaches Verfahren für Gemeindepflege und Angehörige",
-    sum:"Validierungsstudie eines vereinfachten Screening-Tools für nichtmedizinisches Personal und Angehörige, um Hochrisiko-Patienten mit diabetischen Fußkomplikationen in der Gemeinde zu erkennen.",
-    result:"999 Teilnehmende (78% ≥60 Jahre). Vollständiges und verkürztes Tool zeigten exzellente Diskriminanz gegen die Referenznorm (AUC=0,94). Verkürztes Modell: Sensitivität 0,86, Spezifität 0,96. Ermöglicht Dezentralisierung der Früherkennung in Gemeinde und Häuslichkeit.",
-    transfer:"Singapur, aber Screening-Prinzipien für deutsches Case Management übertragbar"
-  },
-  {
-    journal:"J Nurs Manag", year:"2026", pmid:"43256776",
-    author:"Kim GS et al.", pubdate:"2026",
-    added:"30.12.2026", doi:"10.1155/jonm/8310293",
+    journal:"Front Public Health", year:"2026", pmid:"43260365",
+    author:"Primc T et al.", pubdate:"16.12.2026",
+    added:"31.12.2026", doi:"10.3389/fpubh.2026.1986512",
     pubtype:["Journal Article"], errata:[],
-    title:"Dialysepflege: Kognitiver Stress und Hausarbeit erhöhen Muskelbeschwerden",
-    sum:"Querschnittsstudie bei 163 koreanischen Dialysepflegerinnen zur Assoziation zwischen beruflichen Anforderungen und muskuloskelettalen Symptomen; Prüfung, ob Jobressourcen puffern.",
-    result:"81 % berichteten muskuloskelettale Symptome. Höhere kognitive Anforderungen (OR=1,04 pro Kategorie, adjustiert) und längere tägliche Hausarbeit (OR=2,28 pro Kategorieanstieg, p&lt;0,05) waren unabhängig assoziiert. Hypothetisierte Pufferwirkung von Jobressourcen (Autonomie, Support) ließ sich statistisch nicht nachweisen.",
-    transfer:"Korea, Dialysepflege; Belastungsstruktur vergleichbar mit Deutschland"
+    title:"Gewalt gegen ältere Menschen in Heimen und Diensten: Warum Fachkräfte nicht melden",
+    sum:"Querschnittsbefragung von 137 Fachkräften in Pflege- und Privatwohnheimen in Slowenien zu Beobachtung von Gewalt und Bereitschaft, diese zu melden.",
+    result:"80,3% beobachteten psychische Gewalt, 59,9% Vernachlässigung, &gt;90% sagten, sie würden berichten; tatsächlich meldete niemand (0/62 mit validen Daten). Barrieren: Angst vor Vergeltung, Sorge um den Willen der betroffenen Person, keine Sicherheit der Anonymität.",
+    transfer:"Slowenien, europäische Pflegestrukturen; zeigt systemischen Meldefehler über Ländergrenzen."
   },
   {
-    journal:"Nurs Open", year:"2027", pmid:"43256770",
-    author:"Sato T", pubdate:"Jan. 2027",
-    added:"30.12.2026", doi:"10.1002/nop2.71178",
+    journal:"Front Public Health", year:"2026", pmid:"43260064",
+    author:"Lawson L et al.", pubdate:"16.12.2026",
+    added:"31.12.2026", doi:"10.3389/fpubh.2026.1887470",
     pubtype:["Journal Article"], errata:[],
-    title:"Fallkonferenzen in der Gemeindepflege: Wie strukturierte Peer-Reflexion die Fachkompetenz stärkt",
-    sum:"Mixed-Methods-Studie in vier japanischen Gesundheitszentren, die prüft, ob ein strukturiertes Modell für Fallkonferenzen als Fortbildung die Pflegekompetenzen und Teamdynamik von Gemeindepflegerinnen verbessert.",
-    result:"Nach 6 Monaten Implementierung: Eigeneinschätzung der Pflegefähigkeiten stieg signifikant (Cohen d=0,50), Teamfunktionen verbesserten sich (d=0,40). Qualitative Interviews (31 Teilnehmerinnen) bestätigten bessere Fallanalysen und Klientenorientierung. Effekte variierten aber je nach Standort; Kontrollstudien erforderlich.",
-    transfer:"Japan, strukturierte Peer-Learning-Intervention; Modell für deutsche Supervision und Fortbildung"
-  },
-  {
-    journal:"Front Public Health", year:"2026", pmid:"43255639",
-    author:"Grzegorczyk-Dybała A et al.", pubdate:"15.12.2026",
-    added:"30.12.2026", doi:"10.3389/fpubh.2026.2026901",
-    pubtype:["Journal Article", "Multicenter Study"], errata:[],
-    title:"Unterlassene Pflege auf der Intensivstation: Mangelverwaltung fördert Stress und ethische Konflikte",
-    sum:"Querschnittstudie in polnischen Intensivstationen zur Häufigkeit von nicht erbrachter Pflege wegen Zeit- und Personalknappheit und deren Zusammenhang mit Arbeitsstress, ethischem Klima und Jobzufriedenheit.",
-    result:"Mittlere Skorewerte für unterlassene Pflege: 1,75 von 3 Punkten. Höhere Quote unterlassener Pflege korrelierte mit mehr Stresserleben (r=0,468, p&lt;0,001), schlechterem ethischem Klima (r=−0,349, p&lt;0,001), niedrigerer Pflegequalität nach Eigeneinschätzung (r=−0,339, p&lt;0,001) und geringerer Jobzufriedenheit (r=−0,302, p&lt;0,001). Stationen mit ≥20 Betten zeigten höchste Mangelverwaltung und Stress. Personalzahl im Dienst war positiv mit Stresserleben verbunden.",
-    transfer:"Polen, europäischer Kontext; Personalengpässe in ICU sind übertragbar"
-  },
-  {
-    journal:"J Vis Exp", year:"2026", pmid:"43257255",
-    author:"Wang HL et al.", pubdate:"08.12.2026",
-    added:"30.12.2026", doi:"10.3791/74050",
-    pubtype:["Journal Article", "Video-Audio Media"], errata:[],
-    title:"Strukturierte Pflegemaßnahmen und Oxytocin senken Blutungskomplikationen nach vaginaler Geburt",
-    sum:"Prospektive quasi-experimentelle Studie bei 240 Frauen mit vaginaler Geburt: Hierarchisches Empowerment-Pflegekonzept kombiniert mit sequenziellem Oxytocin versus Routinebetreuung mit Einzel-Oxytocin in China.",
-    result:"Intervention reduzierte 24-Stunden-Blutverlust (268,3 ± 84,7 vs. 345,1 ± 101,8 mL; Differenz –76,8 mL, p &lt; 0,001) und Postpartum-Blutungsrate (5,2 % vs. 13,7 %; OR 0,34, p = 0,026). Milchsekretion trat früher ein (18,4 ± 4,2 h vs. 26,9 ± 5,6 h; p &lt; 0,001). Pflegezufriedenheit und Stilloutcomes waren in der Interventionsgruppe besser.",
-    transfer:"China-Studiendaten; Übertragung auf deutsches System wegen unterschiedlicher Oxytocin-Protokolle begrenzt, Pflegeaspekte aber relevant."
+    title:"Unterstützung pflegender Angehöriger beim Krankenhauszugang: Qualitative Evaluation eines Entlassangebotes",
+    sum:"Qualitative Evaluation einer Charity-Entlassungsservice für pflegende Angehörige mit Interviews von 5 Fachkräften und 6 Angehörigen.",
+    result:"Service bot holistische, individualisierte Unterstützung. Ermöglicher: einzelne konsistente Ansprechperson (Vertrauensaufbau), informativ-emotionale Unterstützung. Barrieren: späte Sensibilisierung, schlechte Kenntnis des Services. Angehörige wünschten sich Advocacy bei Entlassungsplanung.",
+    transfer:"Grossbritannien, Modell der gezielten Angehörigen-Unterstützung bei Transition."
   },
 ];
 // === STUDIES-BLOCK-ENDE ===
@@ -2538,7 +2518,7 @@ const RADAR_STAND = "31.12.2026";
 const RADAR_URL = "https://wissen.m-vf.de/ausschreibungen.html#pflege";
 const RADAR_EIGENES = 3;
 const RADAR_ZUHAUSE = false;
-const RADAR_FRISTEN = [["2026-12-31"], ["2027-01-20"], ["2027-01-07", "2027-02-11"], [], [], [], [], ["2027-01-14"], ["2027-01-08"], [], ["2026-12-31"], ["2026-12-31", "2027-01-07", "2027-01-26", "2027-01-26", "2027-01-27"], ["2027-01-07", "2027-01-07", "2027-01-07", "2027-01-11", "2027-01-25", "2027-01-25", "2027-01-29", "2027-01-07"], ["2027-01-14", "2027-02-03", "2027-02-03", "2027-03-10"], ["2027-01-27", "2027-03-10"], [], [], ["2027-01-11", "2027-01-08", "2027-01-08", "2027-01-08", "2027-01-07", "2027-02-15"], ["2027-02-19"], ["2027-01-20", "2027-01-11", "2027-01-08", "2027-01-08", "2027-03-05", "2027-02-10", "2027-02-09", "2027-02-26"], [], []];
+const RADAR_FRISTEN = [["2026-12-31"], [], ["2027-01-07", "2027-02-11"], [], [], [], [], ["2027-01-14"], ["2027-01-08"], [], ["2026-12-31"], ["2026-12-31", "2027-01-07", "2027-01-26", "2027-01-26"], ["2027-01-07", "2027-01-07", "2027-01-07", "2027-01-25", "2027-01-11", "2027-01-25", "2027-01-11", "2027-01-29"], ["2027-01-14", "2027-03-10", "2027-02-03", "2027-02-03"], ["2027-01-27", "2027-03-10"], [], [], ["2027-01-11", "2027-01-08", "2027-01-08", "2027-01-08", "2027-01-07"], ["2027-02-19"], ["2027-01-20", "2027-01-11", "2027-01-08", "2027-01-08", "2027-03-01", "2027-03-05", "2027-02-10", "2027-02-26"], [], []];
 // === RADAR-BLOCK-ENDE ===
 
 // === ZULASSUNG-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
@@ -2552,10 +2532,10 @@ const ZUL_DIGA = 0;
 
 // Beitraege aus dem MVF-Archiv zum Thema — taeglich von scripts/newsfeed.py
 // === NEWS-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const NEWS_STAND = "31.12.2026";
+const NEWS_STAND = "01.01.2027";
 const NEWS = [
+  {titel:"Pflegeneuordnungsgesetz: PKV-Verband sieht Lasten verschoben", datum:"2026-12-14", url:"https://www.monitor-versorgungsforschung.de/news/pflegeneuordnungsgesetz-pkv-verband-sieht-lasten-verschoben/"},
   {titel:"Parkinson-Pflege zuhause: 82 Prozent der Angehörigen überfordert", datum:"2026-12-10", url:"https://www.monitor-versorgungsforschung.de/news/parkinson-pflege-zuhause-82-prozent-der-angehoerigen-ueberfordert/"},
-  {titel:"Pflegereform: Übergangsfristen und weniger Leistungsbeschränkungen sind ein gutes Signal für Pflegebedürftige – Finanzierung weiterhin nicht gesichert", datum:"2026-12-07", url:"https://www.monitor-versorgungsforschung.de/news/pflegereform-uebergangsfristen-und-weniger-leistungsbeschraenkungen-sind-ein-gutes-signal-fuer-pflegebeduerftige-finanzierung-weiterhin-nicht-gesichert/"},
 ];
 // === NEWS-BLOCK-ENDE ===
 

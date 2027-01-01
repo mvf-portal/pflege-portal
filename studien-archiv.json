@@ -1,5 +1,78 @@
 [
  {
+  "pmid": "43262302",
+  "journal": "Br J Community Nurs",
+  "year": "2027",
+  "author": "Case L",
+  "pubdate": "02.01.2027",
+  "added": "31.12.2026",
+  "doi": "10.12968/bjcn.2025.0216",
+  "pubtype": [
+   "Journal Article",
+   "Review"
+  ],
+  "errata": [],
+  "transfer": "Grossbritannien, Community Nursing mit deutschem Äquivalent; Managementrolle auf Evidenz-Basis.",
+  "title": "Fachkrräfte halten nicht in der Gemeindepflege: Was Leitungskräfte bewirken können",
+  "sum": "Literaturübersicht mit Thesensynthese zu Personalfluktuation in englischen Gemeindepflegeteams und Einflussfaktoren auf Verbleib.",
+  "result": "Schlüsselfaktoren: schlanke Administration, gerechte Workload-Verteilung, faire Bezahlung, Berufsentwicklung. Investition in spezialisierte Distriktpflege-Leitungskräfte könnte Frühabgänger halten und Progression unterstützen. Ohne Management und Zeit verfällt Moral und Verbleib.",
+  "aufgenommen": "2027-01-01"
+ },
+ {
+  "pmid": "43261443",
+  "journal": "Front Public Health",
+  "year": "2026",
+  "author": "Wieczorek-Wójcik B et al.",
+  "pubdate": "16.12.2026",
+  "added": "31.12.2026",
+  "doi": "10.3389/fpubh.2026.2006176",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Polen mit vergleichbarem System, direkte Sichtbarkeit von Personalbemessung-Effekten auf häufige Schäden.",
+  "title": "Mehr Pflegepersonal in der Intensivpflege: Wirtschaftlichkeit der Dekubitusreduktion",
+  "sum": "Modellgestützte Kosteneffektivitätsanalyse in einer polnischen Intensivstation, ob eine Erhöhung der Pflegepersonalstunden um 1h pro Patientenfall Druckgeschwüre reduziert.",
+  "result": "Eine Stunde mehr Pflege pro Patient und Tag kostete 60.930 EUR pro Jahr und verhinderte 1,36 Druckgeschwürtage; Kosteneinsparungen durch weniger Behandlungstage (841 EUR) deckten nur 1,9% der Personalkosten. Zeigt: Staffing-Gewinne liegen nicht in direkten Dekubitus-Einsparungen, sondern in breiterem Versorgungsergebnis.",
+  "aufgenommen": "2027-01-01"
+ },
+ {
+  "pmid": "43260365",
+  "journal": "Front Public Health",
+  "year": "2026",
+  "author": "Primc T et al.",
+  "pubdate": "16.12.2026",
+  "added": "31.12.2026",
+  "doi": "10.3389/fpubh.2026.1986512",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Slowenien, europäische Pflegestrukturen; zeigt systemischen Meldefehler über Ländergrenzen.",
+  "title": "Gewalt gegen ältere Menschen in Heimen und Diensten: Warum Fachkräfte nicht melden",
+  "sum": "Querschnittsbefragung von 137 Fachkräften in Pflege- und Privatwohnheimen in Slowenien zu Beobachtung von Gewalt und Bereitschaft, diese zu melden.",
+  "result": "80,3% beobachteten psychische Gewalt, 59,9% Vernachlässigung, >90% sagten, sie würden berichten; tatsächlich meldete niemand (0/62 mit validen Daten). Barrieren: Angst vor Vergeltung, Sorge um den Willen der betroffenen Person, keine Sicherheit der Anonymität.",
+  "aufgenommen": "2027-01-01"
+ },
+ {
+  "pmid": "43260064",
+  "journal": "Front Public Health",
+  "year": "2026",
+  "author": "Lawson L et al.",
+  "pubdate": "16.12.2026",
+  "added": "31.12.2026",
+  "doi": "10.3389/fpubh.2026.1887470",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Grossbritannien, Modell der gezielten Angehörigen-Unterstützung bei Transition.",
+  "title": "Unterstützung pflegender Angehöriger beim Krankenhauszugang: Qualitative Evaluation eines Entlassangebotes",
+  "sum": "Qualitative Evaluation einer Charity-Entlassungsservice für pflegende Angehörige mit Interviews von 5 Fachkräften und 6 Angehörigen.",
+  "result": "Service bot holistische, individualisierte Unterstützung. Ermöglicher: einzelne konsistente Ansprechperson (Vertrauensaufbau), informativ-emotionale Unterstützung. Barrieren: späte Sensibilisierung, schlechte Kenntnis des Services. Angehörige wünschten sich Advocacy bei Entlassungsplanung.",
+  "aufgenommen": "2027-01-01"
+ },
+ {
   "pmid": "43257255",
   "journal": "J Vis Exp",
   "year": "2026",
