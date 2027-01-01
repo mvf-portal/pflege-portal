@@ -1,5 +1,23 @@
 [
  {
+  "pmid": "43262305",
+  "journal": "Br J Community Nurs",
+  "year": "2027",
+  "author": "Albarico K et al.",
+  "pubdate": "02.01.2027",
+  "added": "31.12.2026",
+  "doi": "10.12968/bjcn.2025.0103",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Großbritannien/Irland, vergleichbarer Pflegealltag; mangelnde Expertise strukturelles Problem auch in Deutschland",
+  "title": "Delir am Lebensende in der Häuslichkeit: Befunde zu Pflege-Kompetenzgaps und Handlungsbarrieren",
+  "sum": "Qualitative Interviews mit 10 Gemeindepflegekräften zu ihren Erfahrungen in Beurteilung und Management von Delir bei Patienten mit Palliativversorgung zu Hause.",
+  "result": "Vier Themen identifiziert: Begrenzte Kenntnisse und Verständnis von Delir; signifikante Lücken in Beurteilung und Management; mangelnde Unterstützungsstrukturen. Empfehlungen: Multidisziplinärer Ansatz, spezifische Schulung, validierte Screening-Tools für Gemeindesettings erforderlich.",
+  "aufgenommen": "2027-01-01"
+ },
+ {
   "pmid": "43262302",
   "journal": "Br J Community Nurs",
   "year": "2027",
@@ -70,6 +88,25 @@
   "title": "Unterstützung pflegender Angehöriger beim Krankenhauszugang: Qualitative Evaluation eines Entlassangebotes",
   "sum": "Qualitative Evaluation einer Charity-Entlassungsservice für pflegende Angehörige mit Interviews von 5 Fachkräften und 6 Angehörigen.",
   "result": "Service bot holistische, individualisierte Unterstützung. Ermöglicher: einzelne konsistente Ansprechperson (Vertrauensaufbau), informativ-emotionale Unterstützung. Barrieren: späte Sensibilisierung, schlechte Kenntnis des Services. Angehörige wünschten sich Advocacy bei Entlassungsplanung.",
+  "aufgenommen": "2027-01-01"
+ },
+ {
+  "pmid": "43258126",
+  "journal": "J Med Internet Res",
+  "year": "2026",
+  "author": "Yan Y et al.",
+  "pubdate": "30.12.2026",
+  "added": "30.12.2026",
+  "doi": "10.2196/104655",
+  "pubtype": [
+   "Journal Article",
+   "Randomized Controlled Trial"
+  ],
+  "errata": [],
+  "transfer": "Einzelzentrum China; Technologie-gestützte Intervention mit klarer Pflegehandlung übertragbar",
+  "title": "Präoperatives Selbstoffenbarungscoaching und VR-Orientierung: Wirkung auf Schlaf, Angst und Kognition nach Herzchirurgie",
+  "sum": "Randomisierte Studie mit 192 Herzchirurgie-Patienten: Pflegeperson-gestütztes Selbstoffenbarungs-Coaching vor der OP kombiniert mit virtueller Realität (VR)-Besichtigung der ICU gegen Routinevisitation.",
+  "result": "Die Interventionsgruppe zeigte nach 48 Stunden auf der Station bessere Schlafqualität (RCSQ +7,56 Punkte, p=0,002), niedrigere Angst (SAS -2,02 Punkte, p=0,02) und bessere kognitive Screening-Werte (CMMS +1,56 Punkte, p=0,01) als Kontrolle. Effekte waren konsistent über drei Auswertungsmethoden.",
   "aufgenommen": "2027-01-01"
  },
  {
