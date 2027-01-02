@@ -1,5 +1,96 @@
 [
  {
+  "pmid": "43264130",
+  "journal": "Front Public Health",
+  "year": "2026",
+  "author": "Pimparua K et al.",
+  "pubdate": "17.12.2026",
+  "added": "01.01.2027",
+  "doi": "10.3389/fpubh.2026.1999197",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Thailand, prinzipiell übertragbar auf Settings mit Regulierungslücken bei privaten Heimen",
+  "title": "Sturzprävention in Pflegeheimen: Warum Richtlinienumsetzung scheitert und was Schulung bringt",
+  "sum": "Qualitative Studie mit 32 Stakeholdern (Gesundheitsbeamte, Heimleiter, Pflegekräfte) zur Implementierung von Sturzprävention in privaten Pflegeheimen in Thailand.",
+  "result": "Vier zentrale Befunde: (1) Private Heime sind marginalisiert, da zentrale Politiken öffentliche Einrichtungen priorisieren; (2) fehlende Surveillance und datengetriebene Steuerung verschärfen die Unsichtbarkeit des Problems; (3) Lizenzierungsstandards erfassen umfassende Sturzrisikofaktoren nicht; (4) starker Konsens über Notwendigkeit von Schulung und Ausbildung der Pflegekräfte als Schlüssel zur Verbesserung.",
+  "aufgenommen": "2027-01-02"
+ },
+ {
+  "pmid": "43264039",
+  "journal": "Front Public Health",
+  "year": "2026",
+  "author": "Liu C et al.",
+  "pubdate": "17.12.2026",
+  "added": "01.01.2027",
+  "doi": "10.3389/fpubh.2026.2035512",
+  "pubtype": [
+   "Journal Article",
+   "Comparative Study"
+  ],
+  "errata": [],
+  "transfer": "China, Prinzipien zur Validierung von Pflegegradeinstufungen auf Deutschland anwendbar",
+  "title": "Pflegeaufwand bei Demenz: Warum das Klassifikationssystem Betreuungszeit unterschätzt",
+  "sum": "Vergleichsstudie mit 471 Bewohnern (266 ohne Demenz, 205 mit Demenz) zweier chinesischer Pflegeheime zur Validität der nationalen Pflegefähigkeitsbewertung.",
+  "result": "Bewohner mit Demenz hatten bei Pflegegrad 1-3 signifikant längere tägliche Betreuungszeit als solche ohne Demenz (p<0,001), auch nach Ausschluss von verhaltensassoziierten Betreuungszeiten. Bei Graden 0, 4 und 5 kein signifikanter Unterschied. Die nichtlineare Beziehung bei Demenz deutet darauf hin, dass das aktuelle Klassifikationssystem kognitiv-supportive Pflegeanforderungen insbesondere bei leichter bis mittelschwerer Beeinträchtigung nicht erfasst.",
+  "aufgenommen": "2027-01-02"
+ },
+ {
+  "pmid": "43264032",
+  "journal": "Front Public Health",
+  "year": "2026",
+  "author": "Liu N et al.",
+  "pubdate": "17.12.2026",
+  "added": "01.01.2027",
+  "doi": "10.3389/fpubh.2026.2013059",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "China, aber Belastungsmuster und kumulative Effekte prinzipiell übertragbar",
+  "title": "Gewalt gegen Notaufnahmepflegekräfte: Wie Häufigkeit mit Belastung und Kündigungsabsicht zusammenhängt",
+  "sum": "Sekundäranalyse von 138 Notaufnahmepflegekräften zu Arbeitsplatzgewalt (jegliche Gewalt im 6-Monats-Fenster), Compassion Fatigue und Kündigungsabsicht.",
+  "result": "83,3 % (n=115) erlebten mindestens ein Gewalt-Ereignis, überwiegend verbale Aggression (56,5 %). Mit zunehmender Ereignishäufigkeit stiegen Compassion-Fatigue-Werte von 52,6 auf 77,5 (vier Burden-Gruppen: 0, 1-2, 3-4, ≥5 Ereignisse; Spearman ρ=0,50, p<10-9) und Kündigungsabsicht von 8,1 auf 17,2 (ρ=0,59, p<10-9). Jedes zusätzliche Gewalt-Ereignis war mit höherer Compassion Fatigue assoziiert (B=3,42; 95%-KI 2,51-4,34). Keine unbelastete Pflegekraft erreichte die definierte hohe Kündigungsschwelle (Score ≥17), gegenüber 56,5 % bei ≥5 Ereignissen.",
+  "aufgenommen": "2027-01-02"
+ },
+ {
+  "pmid": "43263524",
+  "journal": "BMJ Open",
+  "year": "2026",
+  "author": "Lood Q et al.",
+  "pubdate": "31.12.2026",
+  "added": "31.12.2026",
+  "doi": "10.1136/bmjopen-2026-123605",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Schweden, ähnliche Gesundheitssysteme, prinzipien der Partizipation übertragbar",
+  "title": "Bewohnerbeteiligung an Qualitätsverbesserungen im Pflegeheim: Was Anpassungen der PDSA-Methode ermöglichen",
+  "sum": "Qualitative Studie zur partizipativen Anpassung der Plan-Do-Study-Act-Methode in schwedischem Pflegeheim mit 6 älteren Personen, 8 Angehörigen und 7 Personal.",
+  "result": "Die Analyse identifizierte ein übergeordnendes Thema: Partizipation als kontinuierlicher Prozess, der gemeinsames Verständnis, alltägliche Beziehungen und organisatorische Unterstützung erfordert. Zentrale Bedingungen während der Anpassung waren Erwartungsklärung, Aufgabenverständnis, Facilitation und Zugänglichkeit. Für die praktische Umsetzung betonten alle Teilnehmer die Bedeutung von Alltagsbeziehungen, transparenten Verbesserungsprozessen und organisatorischer Verantwortung.",
+  "aufgenommen": "2027-01-02"
+ },
+ {
+  "pmid": "43262306",
+  "journal": "Br J Community Nurs",
+  "year": "2027",
+  "author": "Chamanga ET et al.",
+  "pubdate": "02.01.2027",
+  "added": "31.12.2026",
+  "doi": "10.12968/bjcn.2026.0122",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Grossbritannien, Arbeitsbelastung und Zeitmanagement-Themen auf deutsche ambulante Pflege übertragbar",
+  "title": "Unbezahlte Mehrarbeit in der Gemeindeschwesterschaft: Systemische Treiber und Lösungsansätze",
+  "sum": "Systemische Analyse von Leaveism (unbezahlte Überstunden, Heimarbeit) in der britischen Gemeindeschwesterschaft anhand des SEIPS-Rahmens und Literaturübersicht.",
+  "result": "Zentrale Treiber: Informationstechnologie-Limitierungen, eskalierende Arbeitsbelastung, verankerte kulturelle Normen, suboptimale Arbeitsumgebungen und steigende Patientenerwartungen. Systemische Interventionen erforderlich. Praktische Massnahmen genannt: spezialisierte administrativische Unterstützung und Ambient-Voice-Technologie könnten die Belastung reduzieren.",
+  "aufgenommen": "2027-01-02"
+ },
+ {
   "pmid": "43262305",
   "journal": "Br J Community Nurs",
   "year": "2027",
